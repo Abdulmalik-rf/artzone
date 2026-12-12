@@ -19,6 +19,210 @@
 
 export const GUIDES = [
   {
+    slug: 'choose-printer-dammam',
+    published: '2026-12-12',
+    updated: '2026-12-12',
+    services: ['boxes', 'paper-cups', 'business-cards', 'signage'],
+    cover: {
+      file: 'choose-printer-dammam',
+      alt: { ar: 'صالة طباعة فيها ماكينة أوفست وماكينة طباعة رقمية وطاولة عليها نماذج مطبوعة', en: 'A print floor with an offset press, a digital press and a table of printed samples' },
+    },
+    ar: {
+      title: 'أفضل مطبعة في الدمام: كيف تختار المطبعة المناسبة لطلبك؟ | آرت زون',
+      description: 'كيف تختار أفضل مطبعة في الدمام لطلبك؟ ثمانية معايير قبل طلب عرض السعر: نوع العمل، المصنع أم الوسيط، البروفة، تقنية الطباعة، التشطيبات، تفاصيل عرض السعر، التقييمات، والتوصيل.',
+      h1: 'أفضل مطبعة في الدمام: كيف تختار المطبعة المناسبة لطلبك؟',
+      summary: 'لا توجد مطبعة واحدة هي الأفضل لكل الطلبات؛ فالمطبعة المناسبة لكروت العمل قد لا تكون المناسبة لعلب الطعام أو لوحة المحل. وأفضل مطبعة لطلبك هي التي تنفّذ هذا النوع من العمل داخل مصنعها، وترسل بروفة قبل الطباعة، وتقدّم عرض سعر مفصّلاً، ولها تقييمات حديثة من عملاء طلبوا العمل نفسه. وفيما يلي ثمانية معايير تساعدكم على المقارنة بين مطابع الدمام قبل اعتماد الطلب.',
+      blocks: [
+        { h: '1. حدّدوا نوع العمل قبل البحث عن المطبعة' },
+        {
+          p: 'تختلف المعدات والخبرة المطلوبة باختلاف المطبوع، لذلك ابدؤوا بتحديد ما تحتاجونه، ثم اسألوا المطبعة عن هذا النوع تحديداً واطلبوا صوراً لأعمال مماثلة نفّذتها.',
+        },
+        {
+          table: {
+            head: ['نوع الطلب', 'ما تسألون عنه'],
+            rows: [
+              ['الكروت والبروشورات والمطبوعات المكتبية', 'توفر الطباعة الرقمية للكميات الصغيرة والأوفست للكميات الكبيرة، والتشطيبات كالبصمة واليوﭬي'],
+              ['العلب والبوكسات', 'تصميم قالب القص (الدايكت) وتنفيذه داخلياً، وإمكانية عمل عينة قبل الإنتاج'],
+              ['الأكواب الورقية وتغليف المقاهي', 'خبرة الطباعة على الأكواب بجدار مفرد ومزدوج، ومناسبة المواد لملامسة الطعام والمشروبات'],
+              ['الأكياس الورقية', 'أنواع الورق والمقابض المتاحة، وتنفيذ المقاسات الخاصة'],
+              ['اللوحات والحروف المضيئة', 'التصنيع والتركيب من الجهة نفسها، ونوع الإضاءة والضمان'],
+              ['البنرات والرول أب', 'توفر ماكينات الطباعة كبيرة الحجم، وخامات الاستخدام الداخلي والخارجي'],
+            ],
+          },
+        },
+        { h: '2. مصنع يطبع بنفسه أم وسيط يرسل الطلب إلى غيره؟' },
+        {
+          p: 'تستقبل بعض المحلات الطلب ثم ترسله إلى مطبعة أخرى للتنفيذ. ولا عيب في ذلك، لكن الطباعة داخل المصنع نفسه تعني تحكماً أكبر في الألوان والمواعيد، وسرعة أكبر في تصحيح أي خطأ. واسألوا مباشرة: أين يُطبع الطلب؟ وهل يُصنع قالب القص والتشطيب داخلياً؟ وهل يمكن زيارة موقع الإنتاج؟',
+        },
+        { h: '3. البروفة قبل الطباعة' },
+        {
+          p: 'تُرسل المطبعة الجيدة بروفة رقمية توضح التصميم بالمقاس والألوان وخط القص، ولا تبدأ الإنتاج قبل اعتمادكم لها كتابياً. وفي الطلبات الكبيرة أو العلب ذات المقاس الخاص، اسألوا عن إمكانية عمل عينة فعلية قبل طباعة الكمية كاملة.',
+        },
+        { h: '4. تقنية الطباعة المناسبة للكمية' },
+        {
+          p: 'الطباعة الرقمية (الديجيتال) أنسب للكميات الصغيرة والطلبات العاجلة، والأوفست أوفر للكميات الكبيرة مع ثبات أعلى في الألوان. والمطبعة التي توفر التقنيتين تستطيع أن تقترح الأنسب لكميتكم بدلاً من أن تفرض تقنية واحدة. ولمزيد من التفاصيل راجعوا دليل الفرق بين الأوفست والطباعة الرقمية.',
+        },
+        { h: '5. التشطيبات المتاحة داخلياً' },
+        {
+          p: 'البصمة الحرارية (الذهبي والفضي) واليوﭬي الموضعي والسلوفان المطفي والمخملي والقص بالقالب هي ما يميّز المطبوع الفاخر. واسألوا هل تُنفَّذ هذه التشطيبات داخل المطبعة أم خارجها، فالتنفيذ الداخلي يختصر الوقت ويقلّل احتمال التلف أثناء النقل.',
+        },
+        { h: '6. عرض سعر مفصّل يمكن مقارنته' },
+        {
+          p: 'لا تقارنوا الأسعار قبل أن تتأكدوا أن العروض تصف المنتج نفسه. ويتضمن عرض السعر الواضح عادةً:',
+        },
+        {
+          ul: [
+            'الكمية والمقاس النهائي.',
+            'نوع الورق أو الخامة ووزنها (الجرام).',
+            'عدد الألوان والطباعة على وجه واحد أو وجهين.',
+            'التشطيبات المطلوبة بالتحديد.',
+            'تكلفة البروفة أو العينة إن وُجدت، وتكلفة التصميم إن طُلب.',
+            'مدة التنفيذ بعد اعتماد البروفة، وطريقة التوصيل وتكلفته.',
+            'شمول السعر لضريبة القيمة المضافة من عدمه.',
+          ],
+        },
+        { h: '7. التقييمات: العدد والحداثة لا النجوم وحدها' },
+        {
+          p: 'تفيد تقييمات خرائط Google في المقارنة، لكن اقرؤوا ما وراء متوسط النجوم: كم عدد التقييمات؟ وهل هي حديثة؟ وهل يذكر أصحابها نوع الطلب الذي تحتاجونه، كالعلب أو الأكواب أو اللوحات؟ فخمس نجوم من عملاء طبعوا كروتاً لا تكفي للحكم على جودة العلب.',
+        },
+        { h: '8. الموقع والتوصيل' },
+        {
+          p: 'تتركّز كثير من مطابع الدمام في أحياء العدامة والبادية والقزاز. وإذا كنتم في الخبر أو الظهران أو الجبيل أو خارج المنطقة الشرقية، فاسألوا عن التوصيل ومدته وتكلفته، وعن رقم تتبع للشحنة.',
+        },
+        { h: 'قائمة أسئلة قبل اعتماد الطلب' },
+        {
+          ul: [
+            'هل نفّذتم هذا النوع من المطبوعات من قبل؟ وهل يمكن رؤية نماذج منه؟',
+            'هل يُطبع الطلب ويُشطَّب داخل مصنعكم؟',
+            'هل ترسلون بروفة قبل الطباعة؟ وهل يمكن عمل عينة؟',
+            'ما التقنية التي تقترحونها لهذه الكمية، ولماذا؟',
+            'ما الذي يشمله السعر بالتحديد؟',
+            'كم مدة التنفيذ بعد اعتماد البروفة؟ وكيف يصل الطلب إلينا؟',
+          ],
+        },
+        { h: 'كيف يجيب مصنع آرت زون عن هذه الأسئلة؟' },
+        {
+          p: 'يقع مصنع آرت زون للطباعة في شارع 18 بحي البادية في الدمام، ويستقبل الزوار من السبت إلى الخميس من 9 صباحاً حتى 9 مساءً. ويُنفَّذ التصميم وقوالب القص والطباعة الرقمية والأوفست والتشطيب داخل المصنع، وتُرسل بروفة رقمية لاعتمادها قبل الإنتاج، وتُشحن الطلبات إلى كافة مدن المملكة مع رقم تتبع. ولأسئلة الكمية والسعر ومدة التنفيذ لطلبكم تحديداً، تواصلوا مع الفريق عبر واتساب.',
+        },
+      ],
+      faq: [
+        {
+          q: 'ما هي أفضل مطبعة في الدمام؟',
+          a: 'يعتمد ذلك على نوع طلبكم. اختاروا مطبعة تنفّذ هذا النوع داخل مصنعها، وترسل بروفة قبل الطباعة، وتقدّم عرض سعر مفصّلاً، ولها تقييمات حديثة تذكر العمل نفسه. واطلبوا عرضين أو ثلاثة للمقارنة.',
+        },
+        {
+          q: 'كيف أعرف أن المطبعة تطبع داخل مصنعها؟',
+          a: 'اسألوا مباشرة أين يُطبع الطلب ويُشطَّب، واطلبوا زيارة موقع الإنتاج أو صوراً للماكينات وللأعمال المنفّذة. والمطبعة التي تملك مصنعها تجيب عن ذلك بوضوح.',
+        },
+        {
+          q: 'هل تكفي البروفة الرقمية؟',
+          a: 'تكفي في أغلب المطبوعات المسطحة كالكروت والبروشورات. أما العلب ذات المقاس الخاص والكميات الكبيرة، فيُفضَّل طلب عينة فعلية قبل الإنتاج.',
+        },
+        {
+          q: 'هل يمكن زيارة مصنع آرت زون؟',
+          a: 'نعم، المصنع في شارع 18 بحي البادية في الدمام، ويستقبل الزوار من السبت إلى الخميس من 9 صباحاً حتى 9 مساءً. ويمكن أيضاً إرسال الطلب كاملاً عبر واتساب دون زيارة.',
+        },
+      ],
+    },
+    en: {
+      title: 'Best Printing Company in Dammam: How to Choose the Right Printer | Art Zone',
+      description: 'How to choose the best printer in Dammam for your job: eight things to check before you ask for a quote, from in-house production and proofs to finishes, quote details, reviews and delivery.',
+      h1: 'Best printing company in Dammam: how to choose the right printer for your job',
+      summary: 'No single printer is best for every job: the right shop for business cards may not be the right one for food boxes or a shop sign. The best printer for your job makes that kind of work in its own plant, sends a proof before printing, gives a detailed quote, and has recent reviews from customers who ordered the same thing. These eight checks help you compare printers in Dammam before you commit.',
+      blocks: [
+        { h: '1. Define the job before you choose the printer' },
+        {
+          p: 'Different print jobs need different machines and skills. Start with what you need, then ask each printer about that product specifically and for photos of similar work they have made.',
+        },
+        {
+          table: {
+            head: ['Job', 'What to ask about'],
+            rows: [
+              ['Business cards, brochures and stationery', 'Digital printing for short runs and offset for large runs, plus finishes such as foil and spot UV'],
+              ['Boxes', 'Cutting dies designed and made in-house, and a sample before production'],
+              ['Paper cups and café packaging', 'Experience printing single- and double-wall cups, and materials suited to food and drink contact'],
+              ['Paper bags', 'The paper and handle options available, and custom sizes'],
+              ['Shop signs and illuminated letters', 'Fabrication and installation by the same company, the lighting used, and the warranty'],
+              ['Banners and roll-ups', 'Wide-format printers, and materials for indoor and outdoor use'],
+            ],
+          },
+        },
+        { h: '2. A printer with its own plant, or a reseller?' },
+        {
+          p: 'Some shops take your order and send it to another printer. That is not wrong in itself, but printing in the same plant gives more control over colour and timing, and faster fixes if something goes wrong. Ask directly: where will this be printed? Are the dies and finishing done in-house? Can we visit the production floor?',
+        },
+        { h: '3. A proof before printing' },
+        {
+          p: 'A good printer sends a digital proof showing the design at size, with colours and cut lines, and does not start production until you approve it in writing. For large runs or custom-size boxes, ask whether a physical sample can be made before the full run.',
+        },
+        { h: '4. The right printing method for the quantity' },
+        {
+          p: 'Digital printing suits short runs and urgent jobs; offset is cheaper at volume and holds colour more consistently. A printer that offers both can recommend the better fit for your quantity instead of pushing one method. Our guide to offset vs digital printing explains the difference in detail.',
+        },
+        { h: '5. Finishes done in-house' },
+        {
+          p: 'Hot foil in gold or silver, spot UV, matte and soft-touch lamination and die-cutting are what make premium print stand out. Ask whether these finishes are done in the same plant: in-house finishing saves time and lowers the risk of damage in transit.',
+        },
+        { h: '6. A detailed quote you can compare' },
+        {
+          p: 'Do not compare prices until you are sure the quotes describe the same product. A clear quote usually states:',
+        },
+        {
+          ul: [
+            'The quantity and finished size.',
+            'The paper or material and its weight (gsm).',
+            'The number of colours, and single- or double-sided printing.',
+            'The exact finishes.',
+            'The cost of a proof or sample, if any, and of design work if you need it.',
+            'The lead time after proof approval, and how delivery works and costs.',
+            'Whether VAT is included.',
+          ],
+        },
+        { h: '7. Reviews: count and recency, not just stars' },
+        {
+          p: 'Google Maps reviews help, but look past the average: how many reviews are there, how recent are they, and do they mention the kind of job you need, such as boxes, cups or signs? Five stars from customers who printed business cards say little about box quality.',
+        },
+        { h: '8. Location and delivery' },
+        {
+          p: 'Many of Dammam’s printers are in Al Adamah, Al Badiyah and Al Qazaz. If you are in Al Khobar, Dhahran, Jubail or outside the Eastern Province, ask about delivery time and cost, and whether shipments are tracked.',
+        },
+        { h: 'Questions to ask before you order' },
+        {
+          ul: [
+            'Have you made this kind of product before, and can we see examples?',
+            'Is the job printed and finished in your own plant?',
+            'Do you send a proof before printing, and can you make a sample?',
+            'Which printing method do you recommend for this quantity, and why?',
+            'What exactly does the price include?',
+            'What is the lead time after proof approval, and how will the order reach us?',
+          ],
+        },
+        { h: 'How Art Zone answers these questions' },
+        {
+          p: 'The Art Zone Printing plant is on 18th Street in Al Badiyah, Dammam, open to visitors Saturday to Thursday from 9 am to 9 pm. Design, cutting dies, digital and offset printing and finishing are all done in the plant; you approve a digital proof before production; and orders ship to every city in Saudi Arabia with tracking. For quantities, prices and lead times on your job, message the team on WhatsApp.',
+        },
+      ],
+      faq: [
+        {
+          q: 'What is the best printing company in Dammam?',
+          a: 'It depends on your job. Choose a printer that makes that kind of product in its own plant, sends a proof before printing, gives a detailed quote, and has recent reviews that mention the same work. Get two or three quotes to compare.',
+        },
+        {
+          q: 'How can I tell whether a printer prints in-house?',
+          a: 'Ask where the job will be printed and finished, and ask to visit the production floor or see photos of the machines and finished work. A printer with its own plant will answer clearly.',
+        },
+        {
+          q: 'Is a digital proof enough?',
+          a: 'For most flat print, such as business cards and brochures, yes. For custom-size boxes and large runs, ask for a physical sample before production.',
+        },
+        {
+          q: 'Can I visit the Art Zone plant?',
+          a: 'Yes. The plant is on 18th Street in Al Badiyah, Dammam, open Saturday to Thursday from 9 am to 9 pm. You can also place the whole order on WhatsApp without visiting.',
+        },
+      ],
+    },
+  },
+  {
     slug: 'paper-cup-sizes',
     published: '2026-10-25',
     updated: '2026-11-13',

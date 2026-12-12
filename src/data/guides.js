@@ -19,6 +19,364 @@
 
 export const GUIDES = [
   {
+    slug: 'ramadan-corporate-gifts',
+    published: '2026-12-12',
+    updated: '2026-12-12',
+    services: ['corporate-gifts', 'boxes', 'paper-bags', 'banners'],
+    cover: {
+      file: 'ramadan-corporate-gifts',
+      alt: { ar: 'صندوق هدايا فاخر كحلي اللون مفتوح بجانب صندوق مغلق على طاولة', en: 'An open navy rigid gift box beside a closed one on a table' },
+    },
+    ar: {
+      title: 'هدايا رمضان للشركات وتوزيعات يوم التأسيس 2027: دليل التجهيز قبل الموسم | آرت زون',
+      description: 'دليل تجهيز هدايا رمضان للشركات وتوزيعات يوم التأسيس لعام 2027: مواعيد الموسم، أفكار صناديق الإهداء والهدايا المطبوعة بالشعار، خطوات الطلب من التصميم حتى التوصيل للفروع، وما تحتاجونه لطلب عرض السعر.',
+      h1: 'هدايا رمضان للشركات وتوزيعات يوم التأسيس: دليل التجهيز قبل موسم 2027',
+      summary: 'يبدأ شهر رمضان 1448 نحو 8 فبراير 2027 بحسب تقويم أم القرى، ويوافق يوم التأسيس 22 فبراير، ويأتي عيد الفطر نحو 9 مارس. ولأن هدايا الشركات تمر بمراحل التصميم والبروفة والإنتاج والتوصيل، ويزداد الطلب على المطابع قبل رمضان، فالأفضل تحديد الهدايا والكميات واعتماد التصاميم خلال يناير. ويجمع هذا الدليل أفكار الهدايا المطبوعة بالشعار وخطوات الطلب وما يلزم لعرض السعر.',
+      blocks: [
+        { h: 'مواعيد موسم 2027' },
+        {
+          table: {
+            head: ['المناسبة', 'الموعد', 'ملاحظة'],
+            rows: [
+              ['بداية رمضان 1448', 'نحو 8 فبراير 2027', 'بحسب تقويم أم القرى، ويُعلن رسمياً برؤية الهلال'],
+              ['يوم التأسيس', '22 فبراير 2027', 'يقع في منتصف رمضان هذا العام'],
+              ['عيد الفطر', 'نحو 9 مارس 2027', 'تُوزَّع هدايا العيد عادةً في الأيام الأخيرة من رمضان'],
+            ],
+          },
+        },
+        {
+          p: 'يقع يوم التأسيس هذا العام داخل شهر رمضان، فيمكن لكثير من الشركات تجهيز هدايا رمضان وتوزيعات يوم التأسيس في طلب واحد بهوية متناسقة، بدلاً من طلبين منفصلين.',
+        },
+        { h: 'أفكار هدايا الشركات المطبوعة بالشعار' },
+        {
+          table: {
+            head: ['الهدية', 'لمن تناسب', 'خيارات الطباعة والتشطيب'],
+            rows: [
+              ['صندوق إهداء فاخر (هارد كفر)', 'كبار العملاء والشركاء', 'شعار بالبصمة الذهبية أو الفضية، سلوفان مخملي، وقاعدة داخلية بمقاس المحتوى'],
+              ['طقم مكتبي: أجندة وقلم', 'الموظفون والعملاء', 'طباعة الشعار، وتغليف بهوية الشركة'],
+              ['كوب حراري', 'الموظفون والفرق الميدانية', 'طباعة الشعار وعبارة رمضانية'],
+              ['وحدة تخزين USB', 'العملاء والشركاء', 'طباعة الشعار، ويمكن وضعها داخل صندوق الإهداء'],
+              ['أكياس هدايا بمقابض', 'كل التوزيعات', 'كيس ورقي بهوية الشركة يطابق ألوان الصندوق'],
+              ['بطاقات تهنئة وملصقات إغلاق', 'كل الهدايا', 'بطاقة بعبارة رمضانية أو بمناسبة يوم التأسيس، وملصق بالشعار لإغلاق العلبة'],
+            ],
+          },
+        },
+        {
+          p: 'وإن رغبتم في تعبئة الصندوق بالتمور أو القهوة، فأرسلوا مقاس العبوات التي ستضعونها فيه، لتُصمَّم القاعدة الداخلية بمقاسها.',
+        },
+        { h: 'التصميم: عبارة رمضانية أم هوية يوم التأسيس؟' },
+        {
+          ul: [
+            'اجعلوا شعار الشركة واضحاً، وأضيفوا عبارة تهنئة قصيرة مثل «رمضان كريم» أو «كل عام وأنتم بخير».',
+            'إن استخدمتم شعار يوم التأسيس أو عناصر هويته، فراجعوا دليل استخدامه الرسمي قبل إرسال التصميم.',
+            'صمّموا نسخة رمضان ونسخة العيد معاً إن احتجتم إليهما، لتعتمدوهما في جولة بروفة واحدة.',
+            'استخدموا ألوان هوية الشركة نفسها على الصندوق والكيس والبطاقة، حتى تبدو الهدية متكاملة.',
+          ],
+        },
+        { h: 'خطوات الطلب من الفكرة حتى التوصيل' },
+        {
+          ul: [
+            'حدّدوا فئات المستلمين (كبار العملاء، الموظفون، الشركاء) وعدد كل فئة.',
+            'اختاروا الهدية لكل فئة وميزانيتها التقريبية.',
+            'أرسلوا الشعار والكميات وموعد التسليم المطلوب لطلب عرض السعر.',
+            'راجعوا البروفة الرقمية واعتمدوها، واطلبوا عينة من صندوق الإهداء إن كانت الكمية كبيرة.',
+            'يبدأ الإنتاج بعد اعتماد البروفة، ثم تُسلَّم الهدايا أو تُشحن إلى المدن والفروع المطلوبة.',
+          ],
+        },
+        { h: 'ما تحتاجونه لطلب عرض السعر' },
+        {
+          ul: [
+            'قائمة الهدايا والكمية لكل منها.',
+            'شعار الشركة بصيغة متجهة (AI أو PDF) وألوان الهوية.',
+            'عبارة التهنئة إن وُجدت.',
+            'المدن أو الفروع التي ستصلها الهدايا.',
+            'موعد التسليم المطلوب.',
+          ],
+        },
+        {
+          cta: {
+            title: 'جهّزوا هدايا رمضان مبكراً',
+            text: 'يجهّز مصنع آرت زون للطباعة في الدمام صناديق الإهداء والهدايا الدعائية المطبوعة والمطرّزة بشعار الشركة، مع بروفة رقمية قبل الإنتاج وشحن لكافة مدن المملكة.',
+            button: 'اطلبوا عرض سعر لهدايا رمضان عبر واتساب',
+            slug: 'corporate-gifts',
+          },
+        },
+      ],
+      faq: [
+        {
+          q: 'متى أطلب هدايا رمضان للشركات؟',
+          a: 'يبدأ رمضان 1448 نحو 8 فبراير 2027، والأفضل تحديد الهدايا والكميات واعتماد التصاميم خلال يناير، لأن الهدايا تمر بالتصميم والبروفة والإنتاج والتوصيل، ويزداد الطلب على المطابع قبل الموسم.',
+        },
+        {
+          q: 'هل يمكن تجهيز هدايا رمضان وتوزيعات يوم التأسيس معاً؟',
+          a: 'نعم، يوافق يوم التأسيس 22 فبراير 2027 منتصف رمضان، فيمكن تجهيز الهديتين في طلب واحد بهوية متناسقة واعتماد تصاميمهما في جولة بروفة واحدة.',
+        },
+        {
+          q: 'هل توصلون الهدايا إلى فروع الشركة في مدن أخرى؟',
+          a: 'نعم، نشحن إلى كافة مدن المملكة مع رقم تتبع لكل شحنة. أرسلوا قائمة المدن والفروع مع الطلب.',
+        },
+        {
+          q: 'ما الهدايا التي يجهّزها مصنع آرت زون؟',
+          a: 'صناديق الإهداء الفاخرة، ووحدات USB، والأجندات، والأقلام، والأكواب الحرارية، وأكياس الهدايا والبطاقات، إضافة إلى الطباعة والتطريز على الملابس الموحدة. ولأسئلة الكمية والسعر ومدة التنفيذ تواصلوا مع الفريق عبر واتساب.',
+        },
+      ],
+    },
+    en: {
+      title: 'Ramadan Corporate Gifts & Founding Day Giveaways 2027: Planning Guide | Art Zone',
+      description: 'Plan Ramadan corporate gifts and Founding Day giveaways for 2027: season dates, branded gift box and giveaway ideas, ordering steps from design to branch delivery, and what to send for a quote.',
+      h1: 'Ramadan corporate gifts and Founding Day giveaways: a planning guide for 2027',
+      summary: 'Ramadan 1448 is expected to begin around 8 February 2027 on the Umm al-Qura calendar, Founding Day falls on 22 February, and Eid al-Fitr is expected around 9 March. Corporate gifts go through design, proofing, production and delivery, and printers get busy before Ramadan, so it is best to settle items and quantities and approve designs during January. This guide covers branded gift ideas, the ordering steps and what you need for a quote.',
+      blocks: [
+        { h: 'Key dates for the 2027 season' },
+        {
+          table: {
+            head: ['Occasion', 'Date', 'Note'],
+            rows: [
+              ['Start of Ramadan 1448', 'Around 8 February 2027', 'Umm al-Qura calendar; confirmed by moon sighting'],
+              ['Founding Day', '22 February 2027', 'Falls in the middle of Ramadan this year'],
+              ['Eid al-Fitr', 'Around 9 March 2027', 'Eid gifts usually go out in the last days of Ramadan'],
+            ],
+          },
+        },
+        {
+          p: 'Because Founding Day falls inside Ramadan this year, many companies can prepare Ramadan gifts and Founding Day giveaways in one order with a matching look, instead of two separate orders.',
+        },
+        { h: 'Branded corporate gift ideas' },
+        {
+          table: {
+            head: ['Gift', 'Best for', 'Print and finish options'],
+            rows: [
+              ['Premium rigid gift box', 'Key clients and partners', 'Logo in gold or silver foil, soft-touch lamination, and an insert sized to the contents'],
+              ['Desk set: planner and pen', 'Staff and clients', 'Printed logo, packed in your brand colours'],
+              ['Thermal mug', 'Staff and field teams', 'Logo and a Ramadan greeting'],
+              ['USB drive', 'Clients and partners', 'Printed logo; can sit inside the gift box'],
+              ['Gift bags with handles', 'All giveaways', 'Branded paper bag matched to the box colours'],
+              ['Greeting cards and seal stickers', 'All gifts', 'A Ramadan or Founding Day card, and a logo sticker to seal the box'],
+            ],
+          },
+        },
+        {
+          p: 'If you plan to fill the box with dates or coffee, send the size of the packs you will use so the insert can be made to fit them.',
+        },
+        { h: 'Design: a Ramadan greeting or Founding Day identity?' },
+        {
+          ul: [
+            'Keep the company logo clear and add a short greeting such as “Ramadan Kareem”.',
+            'If you use the Founding Day logo or its visual identity, check its official usage guidelines before sending the design.',
+            'If you need both a Ramadan and an Eid version, design them together so both are approved in one proof round.',
+            'Use the same brand colours on the box, bag and card so the gift looks like one set.',
+          ],
+        },
+        { h: 'Ordering steps, from idea to delivery' },
+        {
+          ul: [
+            'Group your recipients (key clients, staff, partners) and count each group.',
+            'Choose a gift and a rough budget for each group.',
+            'Send your logo, quantities and required delivery date for a quote.',
+            'Review and approve the digital proof, and ask for a sample gift box on large orders.',
+            'Production starts after proof approval; gifts are then delivered or shipped to your cities and branches.',
+          ],
+        },
+        { h: 'What to send for a quote' },
+        {
+          ul: [
+            'The list of gifts and the quantity of each.',
+            'Your logo in vector format (AI or PDF) and your brand colours.',
+            'Your greeting text, if any.',
+            'The cities or branches the gifts must reach.',
+            'Your required delivery date.',
+          ],
+        },
+        {
+          cta: {
+            title: 'Get your Ramadan gifts ready early',
+            text: 'Art Zone Printing in Dammam prepares gift boxes and promotional gifts printed or embroidered with your company logo, with a digital proof before production and delivery across Saudi Arabia.',
+            button: 'Get a Ramadan gift quote on WhatsApp',
+            slug: 'corporate-gifts',
+          },
+        },
+      ],
+      faq: [
+        {
+          q: 'When should I order Ramadan corporate gifts?',
+          a: 'Ramadan 1448 is expected to begin around 8 February 2027. It is best to settle gifts and quantities and approve designs during January, because gifts go through design, proofing, production and delivery, and printers get busy before the season.',
+        },
+        {
+          q: 'Can Ramadan gifts and Founding Day giveaways be prepared together?',
+          a: 'Yes. Founding Day, 22 February 2027, falls in the middle of Ramadan, so both can be prepared in one order with a matching look and approved in one proof round.',
+        },
+        {
+          q: 'Can you deliver gifts to our branches in other cities?',
+          a: 'Yes. We ship to every city in Saudi Arabia with tracking on every shipment. Send the list of cities and branches with your order.',
+        },
+        {
+          q: 'Which gifts does Art Zone make?',
+          a: 'Premium gift boxes, USB drives, planners, pens, thermal mugs, gift bags and cards, plus printing and embroidery on uniforms. For quantities, prices and lead times, message the team on WhatsApp.',
+        },
+      ],
+    },
+  },
+  {
+    slug: 'ramadan-packaging',
+    published: '2026-12-12',
+    updated: '2026-12-12',
+    services: ['boxes', 'stickers-labels', 'paper-bags', 'paper-cups'],
+    cover: {
+      file: 'ramadan-packaging',
+      alt: { ar: 'علب كرافت للمخبوزات والحلويات بينها علبة بنافذة شفافة على طاولة محل', en: 'Kraft pastry and dessert boxes, one with a clear window, on a shop counter' },
+    },
+    ar: {
+      title: 'تغليف رمضان والعيد لمحلات التمور والحلويات والمقاهي: دليل التجهيز 2027 | آرت زون',
+      description: 'دليل تجهيز تغليف رمضان والعيد لمحلات التمور والحلويات والمقاهي: علب التمور والحلويات، ملصقات المنتجات، أكياس الهدايا، والأكواب بتصميم الموسم، مع نصائح التصميم والمواد الغذائية ومواعيد الطلب.',
+      h1: 'تغليف رمضان والعيد لمحلات التمور والحلويات والمقاهي: دليل التجهيز لموسم 2027',
+      summary: 'رمضان والعيد أكبر موسم لمحلات التمور والحلويات والمقاهي، والتغليف بتصميم الموسم يجعل المنتج هدية جاهزة. ويبدأ رمضان 1448 نحو 8 فبراير 2027 ويأتي عيد الفطر نحو 9 مارس، لذا يُفضَّل اعتماد تصاميم علب الموسم وملصقاته في يناير، وطباعة نسختي رمضان والعيد معاً. ويجمع هذا الدليل قطع التغليف الأكثر طلباً في الموسم ونصائح تصميمها وتجهيزها.',
+      blocks: [
+        { h: 'قطع التغليف الأكثر طلباً في رمضان والعيد' },
+        {
+          table: {
+            head: ['القطعة', 'لمن تناسب', 'ما يُراعى فيها'],
+            rows: [
+              ['علب التمور الفاخرة (هارد كفر)', 'محلات التمور والهدايا', 'قاعدة داخلية أو تقسيمات بمقاس التمر، وشعار بالبصمة الذهبية'],
+              ['علب الحلويات والمعمول (البوكسات)', 'محلات الحلويات والمخابز', 'خامات مخصصة لملامسة الطعام، ونافذة شفافة عند الحاجة'],
+              ['ملصقات المنتجات (ليبل رول)', 'التمور والحلويات والقهوة', 'اسم المنتج ووزنه، وملصق إغلاق بتصميم الموسم'],
+              ['أكياس هدايا بمقابض', 'كل المحلات', 'كيس بتصميم رمضاني يطابق العلبة'],
+              ['أكواب بتصميم الموسم', 'المقاهي', 'نسخة رمضانية من كوب المقهى بأحبار آمنة لعبوات الأغذية'],
+              ['بنرات ورول أب', 'واجهة المحل وخيام رمضان', 'عروض الموسم وأوقات العمل الرمضانية'],
+            ],
+          },
+        },
+        { h: 'نصائح تصميم تغليف الموسم' },
+        {
+          ul: [
+            'حافظوا على شعار المحل وألوانه، وأضيفوا عناصر رمضانية كالهلال والفانوس والعبارات القصيرة.',
+            'صمّموا نسخة رمضان ونسخة العيد معاً، واعتمدوهما في جولة بروفة واحدة.',
+            'إن أردتم استخدام العلب بعد الموسم، فاجعلوا التصميم الأساسي ثابتاً وضعوا عبارة الموسم على ملصق أو شريط يُستبدل.',
+            'اختاروا مقاس العلبة حسب أوزان البيع الفعلية، وأرسلوا عينة أو مقاسات المنتج قبل التصميم.',
+          ],
+        },
+        { h: 'المواد الملامسة للطعام' },
+        {
+          p: 'تحتاج علب التمور والحلويات التي يلامسها الطعام مباشرة إلى خامات مخصصة للتغليف الغذائي، وتُطبع الأكواب بأحبار آمنة لعبوات الأغذية. واذكروا عند الطلب إن كان المنتج سيوضع مباشرة في العلبة أم داخل عبوة أو ورق تغليف.',
+        },
+        { h: 'متى تبدؤون الطلب؟' },
+        {
+          p: 'تمر علب الموسم بمراحل التصميم وصنع قالب القص (الدايكت) والبروفة والإنتاج، ويزداد الطلب على مطابع التغليف قبل رمضان. لذلك يُفضَّل تحديد القطع والكميات في ديسمبر ويناير، واعتماد البروفات قبل بداية فبراير، مع ترك كمية إضافية لطلبات العيد.',
+        },
+        { h: 'ما تحتاجونه لطلب عرض السعر' },
+        {
+          ul: [
+            'قائمة القطع: العلب والملصقات والأكياس والأكواب.',
+            'مقاس كل علبة أو مقاسات المنتج والوزن.',
+            'الكمية التقريبية لكل قطعة، ولرمضان والعيد كلٍّ على حدة.',
+            'الشعار وألوان الهوية وعبارة الموسم.',
+            'موعد التسليم والمدينة.',
+          ],
+        },
+        {
+          cta: {
+            title: 'جهّزوا علب الموسم قبل الزحام',
+            text: 'يصمّم مصنع آرت زون للطباعة في الدمام علب التمور والحلويات وقوالب قصّها ويطبعها مع الملصقات والأكياس والأكواب بهوية واحدة، مع بروفة رقمية قبل الإنتاج وشحن لكافة مدن المملكة.',
+            button: 'اطلبوا عرض سعر لتغليف رمضان عبر واتساب',
+            slug: 'boxes',
+          },
+        },
+      ],
+      faq: [
+        {
+          q: 'متى أطلب علب رمضان والعيد؟',
+          a: 'يبدأ رمضان 1448 نحو 8 فبراير 2027، والأفضل تحديد القطع والكميات في ديسمبر ويناير واعتماد البروفات قبل بداية فبراير، لأن العلب تمر بتصميم قالب القص والبروفة والإنتاج، ويزداد الطلب قبل الموسم.',
+        },
+        {
+          q: 'هل يمكن طباعة نسختي رمضان والعيد معاً؟',
+          a: 'نعم، ويُفضَّل تصميمهما معاً واعتمادهما في جولة بروفة واحدة، ثم تحديد كمية كل نسخة حسب توقعات البيع.',
+        },
+        {
+          q: 'هل الخامات مناسبة للتمور والحلويات؟',
+          a: 'تُستخدم في علب الطعام خامات مخصصة للتغليف الغذائي، وتُطبع الأكواب بأحبار آمنة لعبوات الأغذية. اذكروا عند الطلب إن كان المنتج سيوضع مباشرة في العلبة.',
+        },
+        {
+          q: 'هل تطبعون العلب والملصقات والأكياس في طلب واحد؟',
+          a: 'نعم، تُنتج العلب والملصقات والأكياس والأكواب في مصنع آرت زون بالدمام، فتصلكم بهوية متطابقة الألوان في طلب واحد. ولأسئلة الكمية والسعر ومدة التنفيذ تواصلوا مع الفريق عبر واتساب.',
+        },
+      ],
+    },
+    en: {
+      title: 'Ramadan & Eid Packaging for Date, Sweet Shops & Cafés: 2027 Guide | Art Zone',
+      description: 'Plan Ramadan and Eid packaging for date shops, sweet shops and cafés: date and dessert boxes, product labels, gift bags and seasonal cups, with design tips, food-contact materials and when to order.',
+      h1: 'Ramadan and Eid packaging for date shops, sweet shops and cafés: a 2027 planning guide',
+      summary: 'Ramadan and Eid are the biggest season for date shops, sweet shops and cafés, and seasonal packaging turns a product into a ready-made gift. Ramadan 1448 is expected to begin around 8 February 2027 and Eid al-Fitr around 9 March, so it is best to approve seasonal box and label designs in January and print the Ramadan and Eid versions together. This guide covers the most-ordered seasonal packaging and how to design and prepare it.',
+      blocks: [
+        { h: 'The most-ordered Ramadan and Eid packaging' },
+        {
+          table: {
+            head: ['Item', 'Best for', 'What to consider'],
+            rows: [
+              ['Premium rigid date boxes', 'Date and gift shops', 'An insert or dividers sized to the dates, and a gold-foil logo'],
+              ['Dessert and maamoul boxes', 'Sweet shops and bakeries', 'Food-contact materials, and a clear window where useful'],
+              ['Product roll labels', 'Dates, sweets and coffee', 'Product name and weight, plus a seasonal seal sticker'],
+              ['Gift bags with handles', 'Every shop', 'A Ramadan design matched to the box'],
+              ['Seasonal cups', 'Cafés', 'A Ramadan edition of your cup, printed with food-safe inks'],
+              ['Banners and roll-ups', 'Shop fronts and Ramadan tents', 'Seasonal offers and Ramadan opening hours'],
+            ],
+          },
+        },
+        { h: 'Design tips for seasonal packaging' },
+        {
+          ul: [
+            'Keep your logo and brand colours, and add Ramadan elements such as the crescent, lanterns and a short greeting.',
+            'Design the Ramadan and Eid versions together and approve both in one proof round.',
+            'If you want to keep using the boxes after the season, keep the main design neutral and put the seasonal greeting on a replaceable sticker or band.',
+            'Size boxes to your actual selling weights, and send a sample or product dimensions before design.',
+          ],
+        },
+        { h: 'Food-contact materials' },
+        {
+          p: 'Date and dessert boxes that touch food directly need food-grade packaging board, and cups are printed with food-safe inks. When you order, say whether the product goes straight into the box or inside a tray or wrapper.',
+        },
+        { h: 'When to start ordering' },
+        {
+          p: 'Seasonal boxes go through design, a cutting die, proofing and production, and packaging printers get busy before Ramadan. So it is best to settle items and quantities in December and January, approve proofs before early February, and keep extra stock in mind for Eid orders.',
+        },
+        { h: 'What to send for a quote' },
+        {
+          ul: [
+            'The list of items: boxes, labels, bags and cups.',
+            'The size of each box, or the product dimensions and weight.',
+            'Rough quantities for each item, separately for Ramadan and Eid.',
+            'Your logo, brand colours and seasonal greeting.',
+            'Your delivery date and city.',
+          ],
+        },
+        {
+          cta: {
+            title: 'Get your seasonal boxes ready before the rush',
+            text: 'Art Zone Printing in Dammam designs date and dessert boxes and their cutting dies, and prints them with labels, bags and cups in one brand, with a digital proof before production and delivery across Saudi Arabia.',
+            button: 'Get a Ramadan packaging quote on WhatsApp',
+            slug: 'boxes',
+          },
+        },
+      ],
+      faq: [
+        {
+          q: 'When should I order Ramadan and Eid boxes?',
+          a: 'Ramadan 1448 is expected to begin around 8 February 2027. It is best to settle items and quantities in December and January and approve proofs before early February, because boxes need a cutting die, proofing and production, and demand rises before the season.',
+        },
+        {
+          q: 'Can the Ramadan and Eid versions be printed together?',
+          a: 'Yes. Design both together, approve them in one proof round, then set the quantity of each version from your sales forecast.',
+        },
+        {
+          q: 'Are the materials suitable for dates and sweets?',
+          a: 'Food boxes use food-grade packaging materials, and cups are printed with food-safe inks. Tell us when you order whether the product goes straight into the box.',
+        },
+        {
+          q: 'Can you print boxes, labels and bags in one order?',
+          a: 'Yes. Boxes, labels, bags and cups are all made at the Art Zone plant in Dammam, so they arrive colour-matched in one order. For quantities, prices and lead times, message the team on WhatsApp.',
+        },
+      ],
+    },
+  },
+  {
     slug: 'choose-printer-dammam',
     published: '2026-12-12',
     updated: '2026-12-12',

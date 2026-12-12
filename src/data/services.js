@@ -58,6 +58,16 @@ export const SERVICES = [
         'أكياس ورقية للطلبات الخارجية والمنتجات',
         'ملصقات بالشعار للعلب والأكياس والعبوات',
       ],
+      local: {
+        title: 'مصنع تغليف للمقاهي والمطاعم في المنطقة الشرقية',
+        intro: 'تُطبع الأكواب والعلب والأكياس والملصقات في مصنع آرت زون للطباعة بحي البادية في الدمام، ثم تُسلَّم للمقاهي والمطاعم في المنطقة الشرقية أو تُشحن إلى بقية مدن المملكة.',
+        items: [
+          { use: 'موقع المصنع', pick: 'شارع 18، حي البادية، الدمام 32243.', map: true },
+          { use: 'ساعات العمل', pick: 'من السبت إلى الخميس، من 9 صباحاً حتى 9 مساءً.' },
+          { use: 'المنطقة الشرقية', pick: 'نخدم المقاهي والمطاعم ومحلات الحلويات في الدمام والخبر والظهران والقطيف والجبيل والأحساء.' },
+          { use: 'بقية مدن المملكة', pick: 'نشحن حزمة التغليف كاملة إلى الرياض وجدة وكافة المدن، مع رقم تتبع لكل شحنة.' },
+        ],
+      },
       materials: [
         'أحبار آمنة ومعتمدة لعبوات الأغذية',
         'ورق كرافت طبيعي وكرتون',
@@ -96,8 +106,8 @@ export const SERVICES = [
           a: 'نعم، تُطبع الأكواب بأحبار آمنة ومعتمدة لعبوات الأغذية، وتُستخدم في علب الطعام خامات مخصصة للتغليف الغذائي.',
         },
         {
-          q: 'هل توصلون الطلبات خارج الدمام؟',
-          a: 'نعم، نشحن الطلبات إلى كافة مدن ومحافظات المملكة مع رقم تتبع لكل شحنة.',
+          q: 'هل لديكم مصنع تغليف للمقاهي والمطاعم في المنطقة الشرقية؟',
+          a: 'نعم، يقع مصنع آرت زون للطباعة في شارع 18 بحي البادية في الدمام، وتُطبع فيه الأكواب والعلب والأكياس والملصقات. ونسلّم الطلبات في الخبر والظهران وبقية مدن المنطقة الشرقية، ونشحن إلى كافة مدن المملكة مع رقم تتبع لكل شحنة.',
         },
       ],
     },
@@ -126,6 +136,16 @@ export const SERVICES = [
         'Paper bags for takeaway and products',
         'Logo stickers for boxes, bags and packs',
       ],
+      local: {
+        title: 'Café and restaurant packaging made in the Eastern Province',
+        intro: 'Cups, boxes, bags and stickers are printed at the Art Zone Printing plant in Al Badiyah, Dammam, then delivered to cafés and restaurants across the Eastern Province or shipped to the rest of Saudi Arabia.',
+        items: [
+          { use: 'Plant location', pick: '18th Street, Al Badiyah, Dammam 32243.', map: true },
+          { use: 'Working hours', pick: 'Saturday to Thursday, 9 am to 9 pm.' },
+          { use: 'Eastern Province', pick: 'We serve cafés, restaurants and dessert shops in Dammam, Al Khobar, Dhahran, Qatif, Jubail and Al Ahsa.' },
+          { use: 'Rest of Saudi Arabia', pick: 'We ship the whole packaging bundle to Riyadh, Jeddah and every other city, with tracking on every shipment.' },
+        ],
+      },
       materials: [
         'Food-safe inks approved for food packaging',
         'Natural kraft and board',
@@ -164,8 +184,8 @@ export const SERVICES = [
           a: 'Yes. Cups are printed with food-safe inks approved for food packaging, and food boxes use materials made for food packaging.',
         },
         {
-          q: 'Do you deliver outside Dammam?',
-          a: 'Yes, we ship to every city in Saudi Arabia, with tracking on every shipment.',
+          q: 'Do you have a café and restaurant packaging plant in the Eastern Province?',
+          a: 'Yes. The Art Zone Printing plant is on 18th Street in Al Badiyah, Dammam, where cups, boxes, bags and stickers are printed. We deliver across Al Khobar, Dhahran and the rest of the Eastern Province, and ship to every city in Saudi Arabia with tracking on every shipment.',
         },
       ],
     },
@@ -195,6 +215,16 @@ export const SERVICES = [
         'أكمام عازلة مطبوعة للأكواب',
         'طباعة بلون الهوية أو طباعة كاملة الألوان',
       ],
+      local: {
+        title: 'مطبعة أكواب ورقية في الدمام: من المصنع مباشرة',
+        intro: 'تُطبع الأكواب الورقية والبلاستيكية بشعاركم في مصنع آرت زون للطباعة بحي البادية في الدمام، ثم تُسلَّم في المنطقة الشرقية أو تُشحن إلى بقية مدن المملكة.',
+        items: [
+          { use: 'موقع المصنع', pick: 'شارع 18، حي البادية، الدمام 32243.', map: true },
+          { use: 'ساعات العمل', pick: 'من السبت إلى الخميس، من 9 صباحاً حتى 9 مساءً.' },
+          { use: 'المنطقة الشرقية', pick: 'نطبع أكواب المقاهي والمطاعم في الدمام والخبر والظهران والقطيف والجبيل والأحساء.' },
+          { use: 'بقية مدن المملكة', pick: 'نشحن الأكواب إلى الرياض وجدة وكافة المدن، مع رقم تتبع لكل شحنة.' },
+        ],
+      },
       materials: [
         'ورق مخصص لأكواب المشروبات الساخنة والباردة',
         'أحبار آمنة ومعتمدة لعبوات الأغذية',
@@ -224,8 +254,8 @@ export const SERVICES = [
           a: 'نعم، يجهّز فريق التدقيق الفني ملف الطباعة من شعاركم أو فكرتكم، ويُرسل بروفة رقمية لاعتمادكم قبل بدء الإنتاج.',
         },
         {
-          q: 'هل توصلون الأكواب خارج الدمام؟',
-          a: 'نعم، نشحن الطلبات إلى كافة مدن ومحافظات المملكة مع رقم تتبع لكل شحنة.',
+          q: 'هل توصلون الأكواب إلى الخبر والظهران وخارج الدمام؟',
+          a: 'نعم، نسلّم الطلبات في الخبر والظهران وبقية مدن المنطقة الشرقية، ونشحن إلى كافة مدن ومحافظات المملكة مع رقم تتبع لكل شحنة.',
         },
       ],
     },
@@ -243,6 +273,16 @@ export const SERVICES = [
         'Printed cup sleeves',
         'Brand-colour or full-colour printing',
       ],
+      local: {
+        title: 'Paper cup printing in Dammam, straight from the plant',
+        intro: 'Paper and plastic cups are printed with your logo at the Art Zone Printing plant in Al Badiyah, Dammam, then delivered across the Eastern Province or shipped to the rest of Saudi Arabia.',
+        items: [
+          { use: 'Plant location', pick: '18th Street, Al Badiyah, Dammam 32243.', map: true },
+          { use: 'Working hours', pick: 'Saturday to Thursday, 9 am to 9 pm.' },
+          { use: 'Eastern Province', pick: 'We print cups for cafés and restaurants in Dammam, Al Khobar, Dhahran, Qatif, Jubail and Al Ahsa.' },
+          { use: 'Rest of Saudi Arabia', pick: 'We ship cups to Riyadh, Jeddah and every other city, with tracking on every shipment.' },
+        ],
+      },
       materials: [
         'Cup board made for hot and cold drinks',
         'Food-safe inks approved for food packaging',
@@ -272,8 +312,8 @@ export const SERVICES = [
           a: 'Yes. Our prepress team prepares the print file from your logo or idea and sends a digital proof for approval before production.',
         },
         {
-          q: 'Do you deliver outside Dammam?',
-          a: 'Yes, we ship to every city in Saudi Arabia, with tracking on every shipment.',
+          q: 'Do you deliver cups to Al Khobar, Dhahran and outside Dammam?',
+          a: 'Yes. We deliver across Al Khobar, Dhahran and the rest of the Eastern Province, and ship to every city in Saudi Arabia with tracking on every shipment.',
         },
       ],
     },
@@ -491,6 +531,16 @@ export const SERVICES = [
           { use: 'الهدايا والفعاليات', pick: 'أكياس بمقابض للهدايا والتوزيعات، مع علب الهدايا بالهوية نفسها.', slug: 'corporate-gifts' },
         ],
       },
+      local: {
+        title: 'مصنع أكياس ورقية في الدمام',
+        intro: 'تُصنَّع الأكياس الورقية وتُطبع بشعاركم في مصنع آرت زون للطباعة بحي البادية في الدمام، ثم تُسلَّم في المنطقة الشرقية أو تُشحن إلى بقية مدن المملكة.',
+        items: [
+          { use: 'موقع المصنع', pick: 'شارع 18، حي البادية، الدمام 32243.', map: true },
+          { use: 'ساعات العمل', pick: 'من السبت إلى الخميس، من 9 صباحاً حتى 9 مساءً.' },
+          { use: 'المنطقة الشرقية', pick: 'نخدم المطاعم والمقاهي والمتاجر في الدمام والخبر والظهران والقطيف والجبيل والأحساء.' },
+          { use: 'بقية مدن المملكة', pick: 'نشحن الأكياس للمتاجر والمتاجر الإلكترونية في الرياض وجدة وكافة المدن، مع رقم تتبع لكل شحنة.' },
+        ],
+      },
       materials: [
         'ورق كرافت طبيعي',
         'أحبار صديقة للبيئة',
@@ -527,8 +577,8 @@ export const SERVICES = [
           a: 'نعم، يجهّز فريق التدقيق الفني تصميم الكيس من شعاركم، ويرسل بروفة رقمية لاعتمادها قبل الإنتاج.',
         },
         {
-          q: 'هل توصلون الأكياس خارج الدمام؟',
-          a: 'نعم، نشحن الطلبات إلى كافة مدن ومحافظات المملكة مع رقم تتبع لكل شحنة.',
+          q: 'هل توصلون الأكياس إلى الخبر والظهران وبقية مدن المملكة؟',
+          a: 'نعم، نسلّم الطلبات في الخبر والظهران وبقية مدن المنطقة الشرقية، ونشحن إلى الرياض وجدة وكافة مدن ومحافظات المملكة مع رقم تتبع لكل شحنة.',
         },
       ],
     },
@@ -554,6 +604,16 @@ export const SERVICES = [
           { use: 'Shops and retailers', pick: 'Bags with handles sized to your products, printed in your brand colour or in full colour.' },
           { use: 'Online stores and home businesses', pick: 'Logo bags that go out with every order, ordered with your shipping boxes and stickers.', slug: 'stickers-labels' },
           { use: 'Gifts and events', pick: 'Bags with handles for gifts and giveaways, matched to your gift boxes.', slug: 'corporate-gifts' },
+        ],
+      },
+      local: {
+        title: 'A paper bag plant in Dammam, shipping across Saudi Arabia',
+        intro: 'Paper bags are made and printed with your logo at the Art Zone Printing plant in Al Badiyah, Dammam, then delivered across the Eastern Province or shipped to any city in Saudi Arabia.',
+        items: [
+          { use: 'Plant location', pick: '18th Street, Al Badiyah, Dammam 32243.', map: true },
+          { use: 'Working hours', pick: 'Saturday to Thursday, 9 am to 9 pm.' },
+          { use: 'Eastern Province', pick: 'We serve restaurants, cafés and shops in Dammam, Al Khobar, Dhahran, Qatif, Jubail and Al Ahsa.' },
+          { use: 'Rest of Saudi Arabia', pick: 'We ship bags to shops and online stores in Riyadh, Jeddah and every other city, with tracking on every shipment.' },
         ],
       },
       materials: ['Natural kraft paper', 'Eco-friendly inks'],
@@ -589,8 +649,8 @@ export const SERVICES = [
           a: 'Yes. Our prepress team prepares the bag design from your logo and sends a digital proof for approval before production.',
         },
         {
-          q: 'Do you deliver bags outside Dammam?',
-          a: 'Yes, we ship to every city in Saudi Arabia, with tracking on every shipment.',
+          q: 'Do you supply paper bags outside Dammam?',
+          a: 'Yes. We deliver across Al Khobar, Dhahran and the rest of the Eastern Province, and ship to Riyadh, Jeddah and every other city in Saudi Arabia with tracking on every shipment.',
         },
       ],
     },
@@ -995,6 +1055,16 @@ export const SERVICES = [
         'طباعة وتطريز الملابس الموحدة والتيشيرتات',
         'حقائب قماشية مطبوعة',
       ],
+      local: {
+        title: 'هدايا الشركات من الدمام إلى كافة مدن المملكة',
+        intro: 'تُجهَّز الهدايا الدعائية وتُطبع أو تُطرَّز بشعار شركتكم في مصنع آرت زون للطباعة بحي البادية في الدمام، ثم تُسلَّم في المنطقة الشرقية أو تُشحن إلى بقية مدن المملكة.',
+        items: [
+          { use: 'موقع المصنع', pick: 'شارع 18، حي البادية، الدمام 32243.', map: true },
+          { use: 'ساعات العمل', pick: 'من السبت إلى الخميس، من 9 صباحاً حتى 9 مساءً.' },
+          { use: 'المنطقة الشرقية', pick: 'نجهّز هدايا الشركات والجهات في الدمام والخبر والظهران والقطيف والجبيل والأحساء.' },
+          { use: 'بقية مدن المملكة', pick: 'نشحن الهدايا إلى الرياض وجدة وكافة المدن، مع رقم تتبع لكل شحنة.' },
+        ],
+      },
       materials: ['قطن وأنسجة منسوجة', 'طباعة وتطريز مباشر على الملابس', 'علب معدنية وصناديق إهداء'],
       audience: [
         'الشركات والمؤسسات',
@@ -1015,6 +1085,10 @@ export const SERVICES = [
           q: 'كيف أحصل على عرض سعر للهدايا؟',
           a: 'أرسلوا عبر واتساب المنتجات المطلوبة والكمية والمناسبة وموعد التسليم، ونرد بالخيارات وعرض السعر.',
         },
+        {
+          q: 'هل توصلون هدايا الشركات خارج الدمام؟',
+          a: 'نعم، نسلّم الطلبات في الخبر والظهران وبقية مدن المنطقة الشرقية، ونشحن إلى كافة مدن ومحافظات المملكة مع رقم تتبع لكل شحنة.',
+        },
       ],
     },
     en: {
@@ -1032,6 +1106,16 @@ export const SERVICES = [
         'Uniform and t-shirt printing and embroidery',
         'Printed tote bags',
       ],
+      local: {
+        title: 'Corporate gifts from Dammam, delivered across Saudi Arabia',
+        intro: 'Promotional gifts are prepared and printed or embroidered with your company logo at the Art Zone Printing plant in Al Badiyah, Dammam, then delivered across the Eastern Province or shipped to the rest of Saudi Arabia.',
+        items: [
+          { use: 'Plant location', pick: '18th Street, Al Badiyah, Dammam 32243.', map: true },
+          { use: 'Working hours', pick: 'Saturday to Thursday, 9 am to 9 pm.' },
+          { use: 'Eastern Province', pick: 'We prepare corporate gifts for companies and organisations in Dammam, Al Khobar, Dhahran, Qatif, Jubail and Al Ahsa.' },
+          { use: 'Rest of Saudi Arabia', pick: 'We ship gifts to Riyadh, Jeddah and every other city, with tracking on every shipment.' },
+        ],
+      },
       materials: ['Cotton and woven fabrics', 'Direct print and embroidery on clothing', 'Metal tins and gift boxes'],
       audience: [
         'Companies and institutions',
@@ -1048,6 +1132,10 @@ export const SERVICES = [
         {
           q: 'How do I get a quote for gifts?',
           a: 'Send the items, quantity, occasion and delivery date on WhatsApp and we will reply with options and a quote.',
+        },
+        {
+          q: 'Do you deliver corporate gifts outside Dammam?',
+          a: 'Yes. We deliver across Al Khobar, Dhahran and the rest of the Eastern Province, and ship to every city in Saudi Arabia with tracking on every shipment.',
         },
       ],
     },

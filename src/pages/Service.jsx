@@ -1,6 +1,6 @@
 import { useI18n } from '../i18n.jsx'
 import { useHref, useRoute } from '../router.jsx'
-import { waLink } from '../lib/wa.js'
+import { waLink, MAPS_URL } from '../lib/wa.js'
 import { getService } from '../data/services.js'
 import { photoByFile } from '../data/gallery.js'
 import { guidesForService } from '../data/guides.js'
@@ -184,6 +184,35 @@ export default function Service() {
           </ol>
         </div>
       </section>
+
+      {/* ---------- local: where it is made and delivered ---------- */}
+      {c.local && (
+        <section className="sd-picker-band sd-local-band">
+          <div className="container">
+            <h2 className="sec-title sd-h2" data-reveal>
+              {c.local.title}
+            </h2>
+            <p className="sec-sub sd-band-sub" data-reveal>
+              {c.local.intro}
+            </p>
+            <dl className="sd-picker" data-reveal>
+              {c.local.items.map((item) => (
+                <div key={item.use} className="sd-pick">
+                  <dt className="sd-pick-use">{item.use}</dt>
+                  <dd className="sd-pick-what">
+                    {item.pick}
+                    {item.map && (
+                      <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="sd-pick-link">
+                        {ui.mapLink} <span aria-hidden="true" className="sd-pick-arrow">→</span>
+                      </a>
+                    )}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+      )}
 
       {/* ---------- FAQ ---------- */}
       <section className="sd-faq-band">

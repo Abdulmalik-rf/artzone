@@ -269,6 +269,14 @@
   padding-block: 8px 72px;
 }
 
+.sd-local-band {
+  padding-block-start: 72px;
+}
+
+.sd-local-band + .sd-faq-band {
+  padding-block-start: 8px;
+}
+
 .sd-picker {
   margin-top: 28px;
   background: var(--white);

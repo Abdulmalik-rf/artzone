@@ -92,6 +92,7 @@ const dict = {
     },
 
     serviceUi: {
+      mapLink: 'Open in Google Maps',
       home: 'Home',
       services: 'Services',
       options: 'What we make',
@@ -567,6 +568,7 @@ const dict = {
     },
 
     serviceUi: {
+      mapLink: 'عرض الموقع على خرائط جوجل',
       home: 'الرئيسية',
       services: 'الخدمات',
       options: 'ما ننفذه',

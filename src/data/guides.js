@@ -9,7 +9,9 @@
    - Arabic in the formal register; colloquial search term once in
      brackets where it helps.
    - Body is a list of blocks: { h } heading, { p } paragraph,
-     { ul } bullet list, { table: { head, rows } }.
+     { ul } bullet list, { table: { head, rows } },
+     { cta: { title, text, button, slug } } call-to-action box with a
+     WhatsApp quote button and a link to service <slug>.
    - `cover` is an illustrative (AI-generated) photo in /img/guides/<file>.webp
      plus a -768 variant; it is captioned as illustrative on the page, never
      presented as the Art Zone plant or a client job.
@@ -46,6 +48,14 @@ export const GUIDES = [
               ['16 أونز', 'نحو 475 مل', 'الأحجام الكبيرة من اللاتيه والموكا'],
               ['20 أونز', 'نحو 590 مل', 'الأحجام الكبيرة جداً، والمشروبات الباردة'],
             ],
+          },
+        },
+        {
+          cta: {
+            title: 'اخترتم المقاس؟ نطبع أكوابكم بشعاركم',
+            text: 'يطبع مصنع آرت زون للطباعة في الدمام الأكواب الورقية السنقل والدبل والأكواب البلاستيكية الشفافة بشعار مقهاكم وبكافة الأحجام، مع بروفة رقمية قبل الطباعة وشحن لكافة مدن المملكة.',
+            button: 'اطلبوا عرض سعر للأكواب عبر واتساب',
+            slug: 'paper-cups',
           },
         },
         { h: 'أبعاد الكوب: القطر والارتفاع' },
@@ -148,6 +158,14 @@ export const GUIDES = [
               ['16 oz', 'about 475 ml', 'Large lattes and mochas'],
               ['20 oz', 'about 590 ml', 'Extra-large drinks and cold drinks'],
             ],
+          },
+        },
+        {
+          cta: {
+            title: 'Picked your sizes? We print them with your logo',
+            text: 'Art Zone Printing prints single-wall, double-wall and clear cold cups with your café logo at its plant in Dammam, in every size, with a digital proof before printing and delivery across Saudi Arabia.',
+            button: 'Get a cup quote on WhatsApp',
+            slug: 'paper-cups',
           },
         },
         { h: 'Cup dimensions: rim diameter and height' },

@@ -16,7 +16,11 @@
      `kit`    {title, intro, items: [{slug, text}]} — a bundle of other
               services, each card linking to that service page;
      `picker` {title, intro, items: [{use, pick, slug?}]} — "which one
-              suits you" rows, optionally linking to another service.
+              suits you" rows, optionally linking to another service;
+     `local`  {title, intro, items: [{use, pick, map?}]} — where the work is
+              made and delivered (same row layout as picker; `map: true`
+              adds the Google Maps link). Address and hours are the ones
+              on the client's Google Business Profile.
    =================================================================== */
 
 export const SERVICES = [
@@ -306,6 +310,16 @@ export const SERVICES = [
           { use: 'المشاريع المنزلية والعبايات', pick: 'بكجات العبايات والمنتجات بكميات إنتاج مرنة.' },
         ],
       },
+      local: {
+        title: 'مطبعة بوكسات في الدمام: من المصنع مباشرة',
+        intro: 'تُصمَّم العلب وقوالب القص وتُطبع وتُشطَّب في مصنع آرت زون للطباعة بحي البادية في الدمام، ثم تُسلَّم في المنطقة الشرقية أو تُشحن إلى بقية مدن المملكة.',
+        items: [
+          { use: 'موقع المصنع', pick: 'شارع 18، حي البادية، الدمام 32243.', map: true },
+          { use: 'ساعات العمل', pick: 'من السبت إلى الخميس، من 9 صباحاً حتى 9 مساءً.' },
+          { use: 'المنطقة الشرقية', pick: 'نخدم المطاعم والمقاهي والمتاجر في الدمام والخبر والظهران والقطيف والجبيل والأحساء.' },
+          { use: 'بقية مدن المملكة', pick: 'نشحن العلب إلى الرياض وجدة وكافة المدن، مع رقم تتبع لكل شحنة.' },
+        ],
+      },
       materials: [
         'كرتون مضلّع ومقوى',
         'ورق كرافت طبيعي',
@@ -320,6 +334,10 @@ export const SERVICES = [
         'الشركات لعلب الهدايا المؤسسية',
       ],
       faq: [
+        {
+          q: 'أين تقع مطبعة البوكسات في الدمام؟',
+          a: 'يقع مصنع آرت زون للطباعة في شارع 18 بحي البادية في الدمام، ويستقبلكم من السبت إلى الخميس من 9 صباحاً حتى 9 مساءً. ويمكنكم إرسال طلبكم عبر واتساب دون الحاجة إلى الزيارة.',
+        },
         {
           q: 'هل يمكن تنفيذ علبة بمقاس خاص؟',
           a: 'نعم، نصمّم قالب القص حسب مقاس منتجكم، ونرسل بروفة رقمية للتصميم قبل الإنتاج.',
@@ -349,8 +367,8 @@ export const SERVICES = [
           a: 'نعم، يجهّز فريق التدقيق الفني تصميم العلبة وقالب القص من شعاركم ومقاس منتجكم، ويرسل بروفة رقمية لاعتمادها قبل الإنتاج.',
         },
         {
-          q: 'هل توصلون العلب خارج الدمام؟',
-          a: 'نعم، نشحن الطلبات إلى كافة مدن ومحافظات المملكة مع رقم تتبع لكل شحنة.',
+          q: 'هل توصلون العلب إلى الخبر والظهران وخارج الدمام؟',
+          a: 'نعم، نسلّم الطلبات في الخبر والظهران وبقية مدن المنطقة الشرقية، ونشحن إلى كافة مدن ومحافظات المملكة مع رقم تتبع لكل شحنة.',
         },
       ],
     },
@@ -380,6 +398,16 @@ export const SERVICES = [
           { use: 'Home businesses and abayas', pick: 'Abaya and product packaging in flexible quantities.' },
         ],
       },
+      local: {
+        title: 'A box printing company in Dammam, straight from the plant',
+        intro: 'Boxes and their cutting dies are designed, printed and finished at the Art Zone Printing plant in Al Badiyah, Dammam, then delivered across the Eastern Province or shipped to the rest of Saudi Arabia.',
+        items: [
+          { use: 'Plant location', pick: '18th Street, Al Badiyah, Dammam 32243.', map: true },
+          { use: 'Working hours', pick: 'Saturday to Thursday, 9 am to 9 pm.' },
+          { use: 'Eastern Province', pick: 'We serve restaurants, cafés and shops in Dammam, Al Khobar, Dhahran, Qatif, Jubail and Al Ahsa.' },
+          { use: 'Rest of Saudi Arabia', pick: 'We ship boxes to Riyadh, Jeddah and every other city, with tracking on every shipment.' },
+        ],
+      },
       materials: [
         'Corrugated and rigid board',
         'Natural kraft',
@@ -394,6 +422,10 @@ export const SERVICES = [
         'Companies ordering corporate gift boxes',
       ],
       faq: [
+        {
+          q: 'Where is your box printing plant in Dammam?',
+          a: 'The Art Zone Printing plant is on 18th Street in Al Badiyah, Dammam, open Saturday to Thursday from 9 am to 9 pm. You can also place the whole order on WhatsApp without visiting.',
+        },
         {
           q: 'Can you make a box in a custom size?',
           a: 'Yes. We build the cutting die around your product and send a digital proof of the design before production.',
@@ -423,8 +455,8 @@ export const SERVICES = [
           a: 'Yes. Our prepress team prepares the box design and cutting die from your logo and product size, and sends a digital proof for approval before production.',
         },
         {
-          q: 'Do you deliver boxes outside Dammam?',
-          a: 'Yes, we ship to every city in Saudi Arabia, with tracking on every shipment.',
+          q: 'Do you deliver boxes to Al Khobar, Dhahran and outside Dammam?',
+          a: 'Yes. We deliver across Al Khobar, Dhahran and the rest of the Eastern Province, and ship to every city in Saudi Arabia with tracking on every shipment.',
         },
       ],
     },

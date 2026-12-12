@@ -6,8 +6,32 @@ import { getService } from '../data/services.js'
 import NotFound from './NotFound.jsx'
 import './Guide.css'
 
-/* one body block: { h } | { p } | { ul } | { table } */
-function Block({ b }) {
+/* one body block: { h } | { p } | { ul } | { table } | { cta } */
+function Block({ b, lang, href, waMsg }) {
+  if (b.cta) {
+    const svc = getService(b.cta.slug)
+    return (
+      <aside className="ga-callout">
+        <p className="ga-callout-title">{b.cta.title}</p>
+        <p className="ga-callout-text">{b.cta.text}</p>
+        <div className="ga-callout-actions">
+          <a
+            href={waLink(`${waMsg} ${svc ? svc[lang].name : b.cta.title}`)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn btn--wa"
+          >
+            {b.cta.button}
+          </a>
+          {svc && (
+            <a href={href(`/services/${svc.slug}/`)} className="ga-callout-link">
+              {svc[lang].name} <span aria-hidden="true" className="ga-callout-arrow">→</span>
+            </a>
+          )}
+        </div>
+      </aside>
+    )
+  }
   if (b.h) return <h2 className="ga-h2">{b.h}</h2>
   if (b.p) return <p className="ga-p">{b.p}</p>
   if (b.ul)
@@ -105,7 +129,7 @@ export default function Guide() {
 
       <div className="container ga-narrow ga-body">
         {c.blocks.map((b, i) => (
-          <Block key={i} b={b} />
+          <Block key={i} b={b} lang={lang} href={href} waMsg={t.serviceUi.waMsg} />
         ))}
 
         <section className="ga-faq" aria-labelledby="ga-faq-title">

@@ -196,6 +196,17 @@
   color: rgba(246, 243, 236, 0.62);
 }
 
+.ft-credit {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.15s ease;
+}
+
+.ft-credit:hover {
+  color: var(--cyan);
+}
+
 .ft-phone {
   color: rgba(246, 243, 236, 0.85);
   transition: color 0.15s ease;

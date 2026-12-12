@@ -70,6 +70,18 @@ export default function Footer() {
         <div className="ft-rule">
           <p className="ft-copy">
             © <span suppressHydrationWarning>{year}</span> {t.footer.rights}
+            {/* Website credit (user, 12 Dec 2026). nofollow: a link repeated in every
+                page's footer is the pattern Google's link-spam policy names. */}
+            <span aria-hidden="true"> · </span>
+            {t.footer.credit}{' '}
+            <a
+              href="https://siham-marketing.com/websites.html"
+              target="_blank"
+              rel="noopener nofollow"
+              className="ft-credit"
+            >
+              {t.footer.creditName}
+            </a>
           </p>
           <p className="ft-reg">
             {t.footer.cr} <span className="mono" dir="ltr">{CR_NUMBER}</span>

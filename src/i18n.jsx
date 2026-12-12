@@ -382,6 +382,8 @@ const dict = {
       cr: 'CR',
       vat: 'VAT No.',
       backToTop: 'Back to top',
+      credit: 'Design and development:',
+      creditName: 'Siham Marketing',
     },
 
     workPreview: {
@@ -858,6 +860,8 @@ const dict = {
       cr: 'س.ت',
       vat: 'الرقم الضريبي',
       backToTop: 'العودة للأعلى',
+      credit: 'تصميم وتطوير:',
+      creditName: 'سهام للتسويق',
     },
 
     workPreview: {

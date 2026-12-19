@@ -48,8 +48,8 @@ export default function Service() {
             >
               {ui.ctaWa}
             </a>
-            <a href={href('#quote')} className="btn btn--ghost">
-              {ui.ctaQuote}
+            <a href={href(s.b2b ? '/companies/#company-quote' : '#quote')} className="btn btn--ghost">
+              {s.b2b ? ui.ctaCompany : ui.ctaQuote}
             </a>
           </div>
         </div>

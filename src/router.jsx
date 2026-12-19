@@ -8,6 +8,7 @@ import { GUIDE_SLUGS } from './data/guides.js'
      /            /en/            -> home
      /services/   /en/services/   -> services hub
      /services/paper-cups/        -> one service page (slugs in data/services.js)
+     /companies/  /en/companies/  -> for companies (B2B), form at #company-quote
      /guides/     /guides/<slug>/ -> buyer guides (slugs in data/guides.js)
      /work/       /en/work/       -> gallery
      /about/      /en/about/      -> about
@@ -23,6 +24,7 @@ export const DEFAULT_LANG = 'ar'
 export const PAGE_PATHS = {
   home: '/',
   services: '/services/',
+  companies: '/companies/',
   guides: '/guides/',
   work: '/work/',
   about: '/about/',

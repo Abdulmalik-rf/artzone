@@ -1,0 +1,61 @@
+/* ===================================================================
+   Companies — B2B landing page. Layout comes from Service.css (sd-);
+   prefix for additions: co-
+   =================================================================== */
+
+.co .sd-title {
+  max-width: 24ch;
+}
+
+.co-stats {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 48px;
+  margin: 36px 0 0;
+  padding-top: 22px;
+  border-top: 1.5px dashed var(--line-strong);
+}
+
+/* value above label, while the markup keeps dt before dd */
+.co-stat {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: flex-start;
+}
+
+.co-stat-value {
+  margin: 0;
+  font-size: 1.7rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.co-stat-label {
+  font-size: 0.93rem;
+  color: var(--ink-soft);
+}
+
+.co .co-kit {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.co-band {
+  padding-block-start: 72px;
+}
+
+.co-faq {
+  padding-block-start: 8px;
+}
+
+@media (max-width: 1020px) {
+  .co .co-kit {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .co .co-kit {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

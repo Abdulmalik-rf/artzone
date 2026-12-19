@@ -20,6 +20,7 @@ import Contact from './pages/Contact.jsx'
 import NotFound from './pages/NotFound.jsx'
 import Services from './pages/Services.jsx'
 import Service from './pages/Service.jsx'
+import Companies from './pages/Companies.jsx'
 import Guides from './pages/Guides.jsx'
 import Guide from './pages/Guide.jsx'
 
@@ -50,6 +51,7 @@ const PAGES = {
   home: Home,
   services: Services,
   service: Service,
+  companies: Companies,
   guides: Guides,
   guide: Guide,
   work: Work,
@@ -93,17 +95,17 @@ export default function App() {
     return () => document.removeEventListener('click', onClick)
   }, [])
 
-  /* scroll management: pages open at top; home anchors scroll to section.
+  /* scroll management: pages open at top; section anchors (home page and
+     the company form) scroll to their section.
      Same-page anchor clicks scroll smoothly; arriving from another page
      jumps straight to the target instead of gliding past whole sections. */
   const prevPage = useRef(`${page}:${slug}`)
   useEffect(() => {
     const changedPage = prevPage.current !== `${page}:${slug}`
     prevPage.current = `${page}:${slug}`
-    if (page === 'home' && anchor) {
-      document
-        .getElementById(anchor)
-        ?.scrollIntoView({ behavior: changedPage ? 'instant' : 'smooth' })
+    const target = anchor && document.getElementById(anchor)
+    if (target) {
+      target.scrollIntoView({ behavior: changedPage ? 'instant' : 'smooth' })
     } else {
       window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
     }

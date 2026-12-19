@@ -55,8 +55,8 @@ export default function Industries() {
                 <div className="nd-body">
                   <h3 className="nd-name">{item.name}</h3>
                   <p className="nd-desc">{item.desc}</p>
-                  {item.slug && (
-                    <a href={href(`/services/${item.slug}/`)} className="nd-link">
+                  {item.linkText && (
+                    <a href={href(item.path || `/services/${item.slug}/`)} className="nd-link">
                       {item.linkText} <span className="nd-link-arrow" aria-hidden="true">→</span>
                     </a>
                   )}

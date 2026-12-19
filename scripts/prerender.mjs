@@ -33,7 +33,7 @@ const TODAY = new Date().toISOString().slice(0, 10)
 const ssr = await import(pathToFileURL(join(SSR_DIR, 'entry-server.js')).href)
 const { render, dict, GALLERY, PAGE_PATHS, pathFor, SERVICES, SLUG_BY_CAP, GUIDES, pageMeta } = ssr
 const { LEGAL_NAME, CR_NUMBER, UNIFIED_NUMBER, VAT_NUMBER, photoByFile } = ssr
-const { GA_ID } = ssr
+const { GA_ID, COMPANIES } = ssr
 const PAGES = Object.keys(PAGE_PATHS)
 /* every indexable route: fixed pages + one per service */
 const ROUTES = [
@@ -150,6 +150,7 @@ const PAGE_TYPE = {
   home: 'WebPage',
   services: 'CollectionPage',
   service: 'WebPage',
+  companies: 'WebPage',
   guides: 'CollectionPage',
   guide: 'WebPage',
   work: 'CollectionPage',
@@ -287,6 +288,41 @@ function graphFor(page, lang, slug) {
           '@type': 'OfferCatalog',
           name: c.name,
           itemListElement: c.options.map((o) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: o } })),
+        },
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': `${url}#faq`,
+        inLanguage: HREFLANG[lang],
+        mainEntity: c.faq.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a },
+        })),
+      },
+    )
+  }
+
+  if (page === 'companies') {
+    const c = COMPANIES[lang]
+    webPage.mainEntity = { '@id': `${url}#service` }
+    graph.push(
+      {
+        '@type': 'Service',
+        '@id': `${url}#service`,
+        name: c.h1,
+        description: c.summary,
+        url,
+        provider: { '@id': `${SITE}/#business` },
+        audience: { '@type': 'BusinessAudience', name: c.crumb },
+        areaServed: { '@type': 'Country', name: lang === 'ar' ? 'المملكة العربية السعودية' : 'Saudi Arabia' },
+        hasOfferCatalog: {
+          '@type': 'OfferCatalog',
+          name: c.supply.title,
+          itemListElement: c.supply.items.map((i) => ({
+            '@type': 'Offer',
+            itemOffered: { '@id': `${abs(pathFor('service', lang, i.slug))}#service`, '@type': 'Service', name: SERVICE_BY_SLUG[i.slug][lang].name },
+          })),
         },
       },
       {
@@ -508,6 +544,10 @@ ${en.caps.items
   .join('\n')}
 - Banner & Wide-Format Printing (${SERVICE_BY_SLUG.banners.ar.name}): ${SERVICE_BY_SLUG.banners.en.short} — ${abs(pathFor('service', 'en', 'banners'))}
 - Café & Restaurant Packaging bundle (${SERVICE_BY_SLUG['cafe-packaging'].ar.name}): ${SERVICE_BY_SLUG['cafe-packaging'].en.short} — ${abs(pathFor('service', 'en', 'cafe-packaging'))}
+- Project Hoardings & Wayfinding Signs (${SERVICE_BY_SLUG['project-hoardings'].ar.name}): ${SERVICE_BY_SLUG['project-hoardings'].en.short} — ${abs(pathFor('service', 'en', 'project-hoardings'))}
+
+## For companies
+${COMPANIES.en.summary} — ${abs(pathFor('companies', 'en'))}
 
 ## Guides
 ${GUIDES.map((g) => `- [${g.en.h1}](${abs(pathFor('guide', 'en', g.slug))}): ${g.en.summary}`).join('\n')}

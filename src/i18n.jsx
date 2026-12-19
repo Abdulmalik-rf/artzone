@@ -12,6 +12,7 @@ const dict = {
     nav: {
       links: [
         ['/services/', 'Services'],
+        ['/companies/', 'For companies'],
         ['/work/', 'Our Work'],
         ['/guides/', 'Blog'],
         ['/about/', 'About'],
@@ -19,6 +20,7 @@ const dict = {
       ],
       footerLinks: [
         ['/services/', 'What we print'],
+        ['/companies/', 'For companies'],
         ['/guides/', 'Print guides'],
         ['#production', 'Production'],
         ['/work/', 'Our Work'],
@@ -36,6 +38,7 @@ const dict = {
     titles: {
       home: 'Art Zone Printing — Print Manufacturer, Dammam',
       services: 'Printing & Packaging Services in Dammam — Art Zone Printing',
+      companies: 'Corporate Printing & Packaging Supplier in Dammam — Art Zone Printing',
       guides: 'Print & Packaging Guides — Art Zone Printing',
       work: 'Our Work — Art Zone Printing',
       about: 'About the Plant — Art Zone Printing',
@@ -47,6 +50,7 @@ const dict = {
     seo: {
       home: 'Art Zone Printing is a print and packaging factory in Dammam, Saudi Arabia, since 2016: paper cups, boxes, bags, business cards, labels, signage and corporate gifts, delivered Kingdom-wide.',
       services: 'Every print and packaging service at the Art Zone Printing plant in Dammam: paper cups, boxes, paper bags, business cards, stickers, signage, banners and corporate gifts.',
+      companies: 'Boxes, cups, catalogs, project hoardings, signs and gifts for companies, restaurant chains and contractors, from one supplier in Dammam. Send your quantities for one quote.',
       guides: 'Practical print and packaging guides from the Art Zone Printing prepress team: paper cup sizes, offset vs digital printing, print-ready files, print finishes, and paper types and weights.',
       work: 'Real jobs from the Art Zone Printing plant in Dammam: branded paper cups, food packaging, illuminated signs and corporate gifts for clients across Saudi Arabia.',
       about: 'Inside the Art Zone Printing plant in Al Badiyah, Dammam: digital, offset, wide-format and finishing lines under one roof since 2016, trusted by 500+ brands.',
@@ -88,6 +92,7 @@ const dict = {
     wa: {
       general: 'Hello Art Zone, I am contacting you from your website about your printing services.',
       quote: 'Hello Art Zone, I am contacting you from your website and would like a quote.',
+      companies: 'Hello Art Zone, I am contacting you from your website about supplying our company with print and packaging.',
       work: 'Hello Art Zone, I am contacting you from your website and would like something similar to the work in your portfolio.',
     },
 
@@ -111,6 +116,7 @@ const dict = {
       photos: 'From the floor',
       ctaWa: 'Request a quote on WhatsApp',
       ctaQuote: 'Build a job ticket',
+      ctaCompany: 'Request a company quote',
       waMsg: 'Hello Art Zone, I am contacting you from your website and would like a quote for:',
       ready: {
         title: 'Ready to price your order?',
@@ -313,6 +319,8 @@ const dict = {
         },
         {
           name: 'Corporate & offices',
+          path: '/companies/',
+          linkText: 'See how we supply companies',
           desc: 'We fit out new office locations end to end — acrylic wall signs, nameplates and building wayfinding signage.',
         },
         {
@@ -490,6 +498,7 @@ const dict = {
     nav: {
       links: [
         ['/services/', 'الخدمات'],
+        ['/companies/', 'للشركات'],
         ['/work/', 'معرض الأعمال'],
         ['/guides/', 'المدونة'],
         ['/about/', 'عن المصنع'],
@@ -497,6 +506,7 @@ const dict = {
       ],
       footerLinks: [
         ['/services/', 'خدمات الطباعة والتصنيع'],
+        ['/companies/', 'للشركات والمؤسسات'],
         ['/guides/', 'أدلة الطباعة'],
         ['#production', 'خطوط الإنتاج'],
         ['/work/', 'معرض الأعمال'],
@@ -514,6 +524,7 @@ const dict = {
     titles: {
       home: 'آرت زون للطباعة — مصنع طباعة وتغليف متكامل في الدمام',
       services: 'خدمات الطباعة والتغليف في الدمام — آرت زون للطباعة',
+      companies: 'مورّد مطبوعات وتغليف للشركات في الدمام — آرت زون للطباعة',
       guides: 'أدلة الطباعة والتغليف — آرت زون للطباعة',
       work: 'معرض الأعمال — آرت زون للطباعة',
       about: 'عن المصنع — آرت زون للطباعة',
@@ -525,6 +536,7 @@ const dict = {
     seo: {
       home: 'آرت زون للطباعة: مصنع طباعة وتغليف في الدمام منذ 2016. أكواب ورقية، علب وبوكسات، أكياس، بطاقات أعمال، ملصقات، لوحات إعلانية وهدايا دعائية مع الشحن لكافة مناطق المملكة.',
       services: 'خدمات مصنع آرت زون للطباعة في الدمام: طباعة الأكواب الورقية، العلب والبوكسات، الأكياس الورقية، الكروت الشخصية، الاستيكرات، اللوحات المضيئة، البنرات والهدايا الدعائية.',
+      companies: 'علب وأكواب وكتالوجات وأسوار مشاريع ولوحات وهدايا للشركات وسلاسل المطاعم والمقاولين من جهة واحدة في الدمام. أرسلوا الكميات واستلموا عرض سعر واحد.',
       guides: 'أدلة عملية من فريق التدقيق الفني في آرت زون للطباعة: مقاسات الأكواب الورقية، الأوفست والطباعة الرقمية، تجهيز ملفات التصميم، تشطيبات الطباعة، وأنواع الورق وأوزانه.',
       work: 'معرض أعمال آرت زون للطباعة: نماذج حقيقية من إنتاج مصنعنا في الدمام تشمل الأكواب الورقية المطبوعة، علب التغليف، اللوحات المضيئة والهدايا الترويجية.',
       about: 'تعرّف على مصنع آرت زون للطباعة في حي البادية بالدمام: خطوط طباعة رقمية وأوفست وطباعة عريضة وتشطيب تحت سقف واحد منذ 2016، بثقة أكثر من 500 علامة تجارية.',
@@ -566,6 +578,7 @@ const dict = {
     wa: {
       general: 'السلام عليكم، أتواصل معكم عبر موقعكم الإلكتروني للاستفسار عن خدمات الطباعة.',
       quote: 'السلام عليكم، أتواصل معكم عبر موقعكم الإلكتروني وأرغب في الحصول على عرض سعر.',
+      companies: 'السلام عليكم، أتواصل معكم عبر موقعكم الإلكتروني بخصوص توريد مطبوعات وتغليف لشركتنا.',
       work: 'السلام عليكم، أتواصل معكم عبر موقعكم الإلكتروني وأرغب في تنفيذ عمل مشابه لما في معرض أعمالكم.',
     },
 
@@ -589,6 +602,7 @@ const dict = {
       photos: 'من أعمال المصنع',
       ctaWa: 'طلب عرض سعر عبر واتساب',
       ctaQuote: 'تعبئة نموذج الطلب',
+      ctaCompany: 'طلب عرض سعر للشركات',
       waMsg: 'السلام عليكم، أتواصل معكم عبر موقعكم الإلكتروني وأرغب في عرض سعر لـ:',
       ready: {
         title: 'هل أنتم جاهزون لتسعير طلبكم؟',
@@ -791,6 +805,8 @@ const dict = {
         },
         {
           name: 'الشركات والمؤسسات',
+          path: '/companies/',
+          linkText: 'تعرّفوا على خدمات الشركات',
           desc: 'تجهيز المقرات المؤسسية والمكاتب الجديدة باللوحات الجدارية الفاخرة (أكريليك)، اللوحات التعريفية والإرشادية، ومطبوعات الشركات الرسمية.',
         },
         {

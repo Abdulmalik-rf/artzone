@@ -21,6 +21,8 @@
               made and delivered (same row layout as picker; `map: true`
               adds the Google Maps link). Address and hours are the ones
               on the client's Google Business Profile.
+   - `b2b: true` sends the second hero button to the company request form
+     (/companies/#company-quote) instead of the home-page job ticket.
    =================================================================== */
 
 export const SERVICES = [
@@ -660,7 +662,7 @@ export const SERVICES = [
     slug: 'business-cards',
     capTag: '01',
     images: ['bc-premium-foil', 'bc-stock-fan', 'bc-stationery-set'],
-    related: ['stickers-labels', 'corporate-gifts', 'banners'],
+    related: ['company-print', 'stickers-labels', 'corporate-gifts'],
     ar: {
       name: 'بطاقات الأعمال (الكروت الشخصية) والمطبوعات الرسمية',
       short: 'بطاقات أعمال على ورق عادي وفاخر مع البصمة واليوﭬي الموضعي، والأوراق الرسمية والأظرف والبروفايلات.',
@@ -748,6 +750,164 @@ export const SERVICES = [
         {
           q: 'Can you print our full stationery set in one order?',
           a: 'Yes. Business cards, letterheads, envelopes and profiles are printed colour-matched in one order.',
+        },
+      ],
+    },
+  },
+
+  {
+    slug: 'company-print',
+    capTag: '10',
+    b2b: true,
+    images: ['cp-catalogs', 'bc-stationery-set'],
+    related: ['business-cards', 'corporate-gifts', 'project-hoardings'],
+    ar: {
+      name: 'مطبوعات الشركات والكتب (الكتالوجات والبروفايلات)',
+      short: 'بروفايلات الشركات والكتالوجات والبروشورات والتقارير السنوية والكتب والمجلات، طباعة رقمية وأوفست مع التجليد.',
+      title: 'طباعة كتالوجات وبروفايلات شركات وكتب في الدمام — مع التجليد | آرت زون',
+      description: 'طباعة الكتالوجات وملفات الشركات (البروفايلات) والبروشورات والتقارير السنوية والكتب والمجلات في الدمام، رقمية وأوفست، مع تجليد فاخر وحراري وتدبيس، وشحن لكافة مدن المملكة.',
+      h1: 'طباعة الكتالوجات وملفات الشركات والكتب في الدمام',
+      summary: 'يطبع مصنع آرت زون للطباعة في الدمام ملفات الشركات التعريفية (البروفايلات) والكتالوجات والبروشورات والتقارير السنوية، إضافة إلى الكتب والروايات والمجلات، ويجلّدها تجليداً فاخراً أو حرارياً أو بالتدبيس. تُنفَّذ الكميات الصغيرة بالطباعة الرقمية والكميات الكبيرة بالأوفست، وتعتمدون بروفة رقمية قبل بدء الطباعة.',
+      options: [
+        'ملفات الشركات التعريفية (البروفايلات)',
+        'الكتالوجات وقوائم المنتجات',
+        'البروشورات والمطويات',
+        'التقارير السنوية والتقارير المجلّدة',
+        'الكتب والروايات',
+        'المجلات والمطبوعات الدورية',
+        'المجلدات (الفولدرات) والأوراق الرسمية والأظرف',
+      ],
+      picker: {
+        title: 'أي تجليد يناسب مطبوعتكم؟',
+        intro: 'يتحدد التجليد بعدد الصفحات ومدة الاستخدام. أرسلوا عدد الصفحات ونقترح لكم الأنسب مع عرض السعر.',
+        items: [
+          { use: 'بروفايل أو كتالوج قليل الصفحات', pick: 'التدبيس من المنتصف: خفيف ويُفتح بسهولة، ويكون عدد صفحاته من مضاعفات الأربعة.' },
+          { use: 'كتالوج كبير أو تقرير سنوي أو كتاب', pick: 'التجليد الحراري: كعب مسطّح يمكن طباعة العنوان عليه.' },
+          { use: 'إصدار فاخر أو نسخة للإهداء', pick: 'التجليد الفاخر بغلاف مقوّى، مع بصمة حرارية على الغلاف عند الرغبة.' },
+          { use: 'عروض الأسعار وملفات الاجتماعات', pick: 'مجلد (فولدر) بهوية الشركة تُحفظ فيه الأوراق الرسمية والبروشورات.', slug: 'business-cards' },
+        ],
+      },
+      local: {
+        title: 'مطبعة كتالوجات وكتب في الدمام',
+        intro: 'تُطبع مطبوعات الشركات والكتب في مصنع آرت زون للطباعة بحي البادية في الدمام، ثم تُسلَّم في المنطقة الشرقية أو تُشحن إلى بقية مدن المملكة.',
+        items: [
+          { use: 'موقع المصنع', pick: 'شارع 18، حي البادية، الدمام 32243.', map: true },
+          { use: 'ساعات العمل', pick: 'من السبت إلى الخميس، من 9 صباحاً حتى 9 مساءً.' },
+          { use: 'المنطقة الشرقية', pick: 'نخدم الشركات في الدمام والخبر والظهران والقطيف والجبيل والأحساء.' },
+          { use: 'بقية مدن المملكة', pick: 'نشحن المطبوعات إلى الرياض وجدة وكافة المدن، مع رقم تتبع لكل شحنة.' },
+        ],
+      },
+      materials: [
+        'ورق كوشيه 115–350 جم',
+        'سلوفان مخملي ناعم الملمس للأغلفة',
+        'بصمة حرارية ويوﭬي موضعي للأغلفة',
+        'تجليد فاخر وتجليد حراري وتدبيس',
+      ],
+      audience: [
+        'إدارات التسويق والاتصال المؤسسي',
+        'المصانع والموردون (كتالوجات المنتجات)',
+        'الجهات والجمعيات (التقارير السنوية)',
+        'المؤلفون ودور النشر',
+      ],
+      faq: [
+        {
+          q: 'هل تطبعون التقارير السنوية وملفات الشركات؟',
+          a: 'نعم، نطبع ملفات الشركات التعريفية والتقارير السنوية والكتالوجات مع التجليد، ونرسل بروفة رقمية لاعتمادها قبل بدء الطباعة.',
+        },
+        {
+          q: 'ما أنواع التجليد المتوفرة؟',
+          a: 'يتوفر التجليد الفاخر بغلاف مقوّى، والتجليد الحراري، والتدبيس. يناسب التدبيس المطبوعات قليلة الصفحات، ويناسب التجليد الحراري والفاخر الكتب والتقارير.',
+        },
+        {
+          q: 'هل أطبع الكتالوج رقمياً أم أوفست؟',
+          a: 'تناسب الطباعة الرقمية الكميات الصغيرة والطلبات السريعة، ويناسب الأوفست الكميات الكبيرة بتكلفة أقل للنسخة. نقترح لكم الأنسب حسب عدد النسخ والموعد.',
+        },
+        {
+          q: 'ما المعلومات المطلوبة لعرض السعر؟',
+          a: 'عدد الصفحات، والمقاس، وعدد النسخ، ونوع الورق والغلاف إن وُجد تفضيل، وطريقة التجليد، والموعد المطلوب. أرسلوها عبر واتساب مع ملف PDF إن كان جاهزاً.',
+        },
+        {
+          q: 'ما أقل كمية يمكن طلبها؟',
+          a: 'تختلف أقل كمية حسب عدد الصفحات وطريقة الطباعة والتجليد. أرسلوا المواصفات وعدد النسخ التقريبي ونؤكد لكم الحد الأدنى مع عرض السعر.',
+        },
+        {
+          q: 'هل تراجعون ملف التصميم قبل الطباعة؟',
+          a: 'نعم، يراجع فريق التدقيق الفني الملف والألوان وهوامش القص، ويرسل بروفة رقمية لاعتمادكم قبل الطباعة.',
+        },
+      ],
+    },
+    en: {
+      name: 'Company Print, Catalogs & Books',
+      short: 'Company profiles, catalogs, brochures, annual reports, books and magazines, printed digitally or offset and bound.',
+      title: 'Catalog, Company Profile & Book Printing in Dammam — Bound | Art Zone',
+      description: 'Catalogs, company profiles, brochures, annual reports, books and magazines printed in Dammam, digital or offset, with hardcover, perfect or saddle-stitch binding. Delivered across Saudi Arabia.',
+      h1: 'Catalog, company profile and book printing in Dammam',
+      summary: 'Art Zone Printing prints company profiles, catalogs, brochures and annual reports in Dammam, along with books, novels and magazines, and binds them in hardcover, with perfect (glued) binding or with saddle stitching. Short runs are printed digitally and large runs on offset, and you approve a digital proof before printing starts.',
+      options: [
+        'Company profiles',
+        'Catalogs and product lists',
+        'Brochures and leaflets',
+        'Annual reports and bound reports',
+        'Books and novels',
+        'Magazines and periodicals',
+        'Folders, letterheads and envelopes',
+      ],
+      picker: {
+        title: 'Which binding suits your job?',
+        intro: 'Binding depends on the page count and how long the piece will be used. Send the page count and we will suggest the best option with the quote.',
+        items: [
+          { use: 'A profile or catalog with few pages', pick: 'Saddle stitching: light, opens easily, and needs a page count that divides by four.' },
+          { use: 'A large catalog, annual report or book', pick: 'Perfect binding: a flat spine that can carry the title.' },
+          { use: 'A premium edition or a gift copy', pick: 'Hardcover binding, with foil stamping on the cover if you want it.' },
+          { use: 'Proposals and meeting packs', pick: 'A branded folder that holds letterheads and brochures together.', slug: 'business-cards' },
+        ],
+      },
+      local: {
+        title: 'A catalog and book printer in Dammam',
+        intro: 'Company print and books are produced at the Art Zone Printing plant in Al Badiyah, Dammam, then delivered across the Eastern Province or shipped to the rest of Saudi Arabia.',
+        items: [
+          { use: 'Plant location', pick: '18th Street, Al Badiyah, Dammam 32243.', map: true },
+          { use: 'Working hours', pick: 'Saturday to Thursday, 9 am to 9 pm.' },
+          { use: 'Eastern Province', pick: 'We serve companies in Dammam, Al Khobar, Dhahran, Qatif, Jubail and Al Ahsa.' },
+          { use: 'Rest of Saudi Arabia', pick: 'We ship to Riyadh, Jeddah and every other city, with tracking on every shipment.' },
+        ],
+      },
+      materials: [
+        'Coated art paper, 115–350 gsm',
+        'Soft-touch lamination for covers',
+        'Foil stamping and spot UV for covers',
+        'Hardcover, perfect and saddle-stitch binding',
+      ],
+      audience: [
+        'Marketing and corporate communication teams',
+        'Factories and suppliers (product catalogs)',
+        'Organisations and associations (annual reports)',
+        'Authors and publishers',
+      ],
+      faq: [
+        {
+          q: 'Do you print annual reports and company profiles?',
+          a: 'Yes. We print and bind company profiles, annual reports and catalogs, and send a digital proof for your approval before printing.',
+        },
+        {
+          q: 'What binding options do you offer?',
+          a: 'Hardcover, perfect (glued) binding and saddle stitching. Saddle stitching suits pieces with few pages; perfect binding and hardcover suit books and reports.',
+        },
+        {
+          q: 'Should I print my catalog digitally or on offset?',
+          a: 'Digital suits short runs and fast jobs; offset suits large runs at a lower cost per copy. We suggest the better fit for your quantity and deadline.',
+        },
+        {
+          q: 'What do you need for a quote?',
+          a: 'The page count, size, number of copies, any paper or cover preference, the binding and your deadline. Send them on WhatsApp, with the PDF if it is ready.',
+        },
+        {
+          q: 'What is the minimum order?',
+          a: 'It depends on the page count, print method and binding. Send the specifications and a rough number of copies and we will confirm the minimum with the quote.',
+        },
+        {
+          q: 'Do you check the design file before printing?',
+          a: 'Yes. Our prepress team checks the file, colours and trim margins, and sends a digital proof for approval before printing.',
         },
       ],
     },
@@ -859,7 +1019,7 @@ export const SERVICES = [
       'rue-du-rhone-pin-logo-sign',
       'steel-table-number-sign',
     ],
-    related: ['banners', 'corporate-gifts', 'business-cards'],
+    related: ['project-hoardings', 'banners', 'business-cards'],
     ar: {
       name: 'اللوحات الإعلانية والمضيئة (لوحات المحلات)',
       short: 'لوحات مضيئة داخلية وخارجية بحروف بارزة، هياكل معدنية، ولوحات إرشادية وتعريفية للمباني والمشاريع.',
@@ -948,10 +1108,158 @@ export const SERVICES = [
   },
 
   {
+    slug: 'project-hoardings',
+    capTag: null,
+    b2b: true,
+    images: ['wide-format-printer-plant', 'rue-du-rhone-illuminated-sign', 'large-format-printer-operator'],
+    related: ['signage', 'banners', 'company-print'],
+    ar: {
+      name: 'أسوار المشاريع (الهوردنق) واللوحات الإرشادية',
+      short: 'تنفيذ أسوار المشاريع الإنشائية والخشبية وطباعة تغطياتها وتركيبها، مع اللوحات الإرشادية والتعريفية للمباني والمواقع.',
+      title: 'أسوار مشاريع (هوردنق) ولوحات إرشادية في الدمام — تنفيذ وتركيب | آرت زون',
+      description: 'تنفيذ أسوار المشاريع الإنشائية والخشبية (الهوردنق) في الدمام مع طباعة التغطيات وتركيبها، وتصنيع اللوحات الإرشادية والتعريفية للمباني والمجمعات والطرق، ولوحات المكاتب.',
+      h1: 'أسوار المشاريع واللوحات الإرشادية في الدمام',
+      summary: 'ينفّذ آرت زون للطباعة في الدمام أسوار المشاريع الإنشائية والخشبية (الهوردنق)، ويطبع تغطياتها على خط الطباعة العريضة ويركّبها في الموقع. ويصنّع أيضاً اللوحات الإرشادية والتعريفية للمباني والمجمعات والمشاريع والطرق، والهياكل المعدنية، ولوحات الأكريليك والأسماء للمكاتب، فيحصل المشروع على السور واللوحات من جهة واحدة.',
+      options: [
+        'أسوار المشاريع الإنشائية والخشبية',
+        'طباعة تغطيات الأسوار وتركيبها في الموقع',
+        'لوحات إرشادية للمباني والمجمعات والمشاريع والطرق',
+        'لوحات تعريفية للأدوار والأقسام والمكاتب',
+        'هياكل معدنية للوحات الكبيرة',
+        'لوحات أكريليك جدارية ولوحات أسماء',
+      ],
+      picker: {
+        title: 'ما الذي يحتاجه مشروعكم في كل مرحلة؟',
+        intro: 'تختلف المطبوعات واللوحات من بدء الأعمال حتى التسليم. اختاروا ما يناسب مرحلتكم الحالية.',
+        items: [
+          { use: 'بدء الأعمال في الموقع', pick: 'سور المشروع بتغطية مطبوعة تحمل هوية المطوّر والمقاول.' },
+          { use: 'أثناء التنفيذ', pick: 'بنرات للموقع، واستبدال تغطيات السور عند تحديث التصميم.', slug: 'banners' },
+          { use: 'قبل تسليم المبنى', pick: 'لوحات إرشادية للمداخل والأدوار والمواقف، ولوحات تعريفية للأقسام والمكاتب.' },
+          { use: 'عند الافتتاح', pick: 'لوحة الواجهة المضيئة بحروف بارزة.', slug: 'signage' },
+        ],
+      },
+      local: {
+        title: 'تنفيذ أسوار المشاريع في المنطقة الشرقية',
+        intro: 'تُطبع التغطيات وتُصنَّع اللوحات في مصنع آرت زون للطباعة بحي البادية في الدمام، ثم يركّبها الفريق الفني في الموقع.',
+        items: [
+          { use: 'موقع المصنع', pick: 'شارع 18، حي البادية، الدمام 32243.', map: true },
+          { use: 'ساعات العمل', pick: 'من السبت إلى الخميس، من 9 صباحاً حتى 9 مساءً.' },
+          { use: 'المنطقة الشرقية', pick: 'نخدم المشاريع في الدمام والخبر والظهران والقطيف والجبيل والأحساء.' },
+          { use: 'خارج المنطقة الشرقية', pick: 'أرسلوا موقع المشروع عبر واتساب لنؤكد إمكانية التركيب وموعده.' },
+        ],
+      },
+      materials: [
+        'هياكل خشبية للأسوار',
+        'هياكل من الحديد والستانلس ستيل للوحات',
+        'فينيل وبنرات مطبوعة على خط الطباعة العريضة',
+        'أكريليك وخامات صلبة للوحات',
+      ],
+      audience: [
+        'شركات المقاولات والمطوّرون العقاريون',
+        'مديرو المشاريع والمرافق',
+        'المجمعات السكنية والتجارية والمباني المكتبية',
+        'الشركات التي تجهّز مقراً جديداً',
+      ],
+      faq: [
+        {
+          q: 'هل تنفذون سور المشروع كاملاً أم الطباعة فقط؟',
+          a: 'ننفّذ أسوار المشاريع الإنشائية والخشبية، ونطبع تغطياتها ونركّبها. وإذا كان السور قائماً، نطبع التغطية ونركّبها عليه بعد معرفة مقاساته.',
+        },
+        {
+          q: 'ما المعلومات المطلوبة لعرض سعر السور؟',
+          a: 'طول السور وارتفاعه، وموقع المشروع، وصور للموقع، والتصميم أو الشعارات المطلوبة، وأي اشتراطات من البلدية أو المطوّر، والموعد المطلوب.',
+        },
+        {
+          q: 'هل تصنّعون اللوحات الإرشادية للمباني والمجمعات؟',
+          a: 'نعم، نصنّع اللوحات الإرشادية والتعريفية للمباني والمجمعات والمشاريع والطرق. أرسلوا المخطط أو قائمة اللوحات المطلوبة لتسعيرها.',
+        },
+        {
+          q: 'هل يشمل العمل التركيب؟',
+          a: 'نعم، يركّب الفريق الفني الأسوار واللوحات في الموقع. وللمواقع خارج المنطقة الشرقية نؤكد إمكانية التركيب وموعده مع عرض السعر.',
+        },
+        {
+          q: 'هل يمكن تنفيذ السور واللوحات في طلب واحد؟',
+          a: 'نعم، يمكن جمع السور وتغطياته واللوحات الإرشادية ولوحة الواجهة في طلب واحد بهوية موحّدة.',
+        },
+      ],
+    },
+    en: {
+      name: 'Project Hoardings & Wayfinding Signs',
+      short: 'Construction and timber hoardings with printed graphics, installed on site, plus wayfinding and identification signs for buildings and projects.',
+      title: 'Construction Hoardings & Wayfinding Signs in Dammam — Installed | Art Zone',
+      description: 'Construction and timber hoardings built in Dammam with printed graphics installed on site, plus wayfinding and identification signs for buildings, compounds, projects and roads.',
+      h1: 'Construction hoardings and wayfinding signs in Dammam',
+      summary: 'Art Zone Printing builds construction and timber project hoardings in Dammam, prints their graphics on its wide-format line and installs them on site. It also makes wayfinding and identification signs for buildings, compounds, projects and roads, steel structures, and acrylic signs and nameplates for offices, so a project gets its hoarding and its signs from one supplier.',
+      options: [
+        'Construction and timber project hoardings',
+        'Printed hoarding graphics, installed on site',
+        'Wayfinding signs for buildings, compounds, projects and roads',
+        'Floor, zone and office identification signs',
+        'Steel structures for large signs',
+        'Acrylic wall signs and nameplates',
+      ],
+      picker: {
+        title: 'What does your project need at each stage?',
+        intro: 'The print and signs a project needs change from site start to handover. Pick what fits your current stage.',
+        items: [
+          { use: 'Site start', pick: 'A project hoarding with printed graphics carrying the developer and contractor branding.' },
+          { use: 'During construction', pick: 'Site banners, and new hoarding graphics when the design changes.', slug: 'banners' },
+          { use: 'Before handover', pick: 'Wayfinding signs for entrances, floors and parking, and identification signs for zones and offices.' },
+          { use: 'Opening', pick: 'An illuminated façade sign with raised letters.', slug: 'signage' },
+        ],
+      },
+      local: {
+        title: 'Project hoardings in the Eastern Province',
+        intro: 'Graphics are printed and signs are made at the Art Zone Printing plant in Al Badiyah, Dammam, then our crew installs them on site.',
+        items: [
+          { use: 'Plant location', pick: '18th Street, Al Badiyah, Dammam 32243.', map: true },
+          { use: 'Working hours', pick: 'Saturday to Thursday, 9 am to 9 pm.' },
+          { use: 'Eastern Province', pick: 'We serve projects in Dammam, Al Khobar, Dhahran, Qatif, Jubail and Al Ahsa.' },
+          { use: 'Outside the Eastern Province', pick: 'Send the project location on WhatsApp and we will confirm whether and when we can install.' },
+        ],
+      },
+      materials: [
+        'Timber frames for hoardings',
+        'Steel and stainless-steel structures for signs',
+        'Vinyl and banners from the wide-format line',
+        'Acrylic and rigid media for signs',
+      ],
+      audience: [
+        'Contractors and property developers',
+        'Project and facility managers',
+        'Residential and commercial compounds and office buildings',
+        'Companies fitting out new offices',
+      ],
+      faq: [
+        {
+          q: 'Do you build the whole hoarding or only print it?',
+          a: 'We build construction and timber hoardings, and print and install their graphics. If the hoarding is already standing, we print the graphics to its measurements and install them on it.',
+        },
+        {
+          q: 'What do you need for a hoarding quote?',
+          a: 'The length and height, the project location, photos of the site, the design or logos, any municipality or developer requirements, and your deadline.',
+        },
+        {
+          q: 'Do you make floor and zone identification signs?',
+          a: 'Yes. We make wayfinding and identification signs for buildings, compounds, projects and roads. Send the floor plan or the list of signs you need and we will price it.',
+        },
+        {
+          q: 'Is installation included?',
+          a: 'Yes. Our crew installs hoardings and signs on site. For sites outside the Eastern Province we confirm availability and timing with the quote.',
+        },
+        {
+          q: 'Can the hoarding and the signs go in one order?',
+          a: 'Yes. The hoarding, its graphics, the wayfinding signs and the façade sign can be one order in one brand.',
+        },
+      ],
+    },
+  },
+
+  {
     slug: 'banners',
     capTag: null,
     images: ['large-format-printer-operator', 'wide-format-printer-plant', 'canvas-art-print-heron'],
-    related: ['signage', 'stickers-labels', 'corporate-gifts'],
+    related: ['project-hoardings', 'signage', 'stickers-labels'],
     ar: {
       name: 'طباعة البنرات والطباعة العريضة',
       short: 'طباعة البنرات وتركيبها، أسوار المشاريع، وطباعة الكانفاس والأقمشة على خط الطباعة العريضة.',

@@ -40,6 +40,7 @@ export const ILLUSTRATIVE = [
   { file: 'boxes-rigid-gift', alt: { ar: 'علبة هدايا صلبة فاخرة بغطاء مغناطيسي باللون الكحلي', en: 'Premium navy rigid gift box with a magnetic lid' } },
   { file: 'bags-handles', alt: { ar: 'أكياس ورقية كرافت وبيضاء بمقابض على طاولة متجر', en: 'Kraft and white paper bags with handles on a shop counter' } },
   { file: 'bags-takeaway', alt: { ar: 'أكياس ورقية للطلبات الخارجية بدون مقابض مع كوب قهوة', en: 'Handle-less kraft takeaway bags beside a coffee cup' } },
+  { file: 'cp-catalogs', alt: { ar: 'كتالوجات ومجلات مجلّدة بأغلفة كحلية وفيروزية', en: 'Bound catalogs and magazines with navy and teal covers' } },
 ].map((p) => ({ ...p, w: 1100, h: 825, illustrative: true }))
 
 /* every photo by file name (gallery wall, plant shots, illustrative), with

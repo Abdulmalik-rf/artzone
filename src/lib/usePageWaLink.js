@@ -17,6 +17,7 @@ export function pageWaText(t, lang, page, slug) {
     if (g) return `${t.guideUi.waMsg} ${g[lang].h1}`
   }
   if (page === 'services') return t.wa.quote
+  if (page === 'companies') return t.wa.companies
   if (page === 'work') return t.wa.work
   return t.wa.general
 }
